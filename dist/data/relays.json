@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T03:26:50Z",
+ "generated_at": "2026-11-29T04:28:08Z",
  "source": "RelaySugar.all + RelayTape.observeBacking/observeReward (Base)",
  "relay_sugar": "0xA9eb3df2F5a6713D6BfD74B0a66647228672a654",
  "relay_tape": "0x2d2B0Bed14477a15cE77181cA84f518e75628cb2",
@@ -215,7 +215,7 @@
      {
       "seconds_ago": 0,
       "cumulative": "10266886957",
-      "block_timestamp": 1795922814,
+      "block_timestamp": 1795926499,
       "value_per_share": "7591423542157"
      },
      {
@@ -244,9 +244,9 @@
      }
     ]
    },
-   "apr_pct": 15.794518068766555,
-   "apr_span_hours": 199.5861111111111,
-   "apr_source": "tape_rewards_cumulative",
+   "apr_pct": null,
+   "apr_span_hours": null,
+   "apr_source": null,
    "display": false
   },
   {
@@ -303,43 +303,13 @@
      "value_per_share": "0"
     }
    ],
-   "tape_rewards": {
-    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": [
-     {
-      "seconds_ago": 0,
-      "cumulative": "1235888889652",
-      "block_timestamp": 1795922815,
-      "value_per_share": "5928413191420"
-     },
-     {
-      "seconds_ago": 3600,
-      "cumulative": "1140401188845",
-      "block_timestamp": 1795219623,
-      "value_per_share": "5470369956455"
-     },
-     {
-      "seconds_ago": 86400,
-      "cumulative": "1140401188845",
-      "block_timestamp": 1795219623,
-      "value_per_share": "5470369956455"
-     },
-     {
-      "seconds_ago": 172800,
-      "cumulative": "1140401188845",
-      "block_timestamp": 1795219623,
-      "value_per_share": "5470369956455"
-     },
-     {
-      "seconds_ago": 604800,
-      "cumulative": "1140401188845",
-      "block_timestamp": 1795219623,
-      "value_per_share": "5470369956455"
-     }
-    ]
+   "tape_rewards": {},
+   "tape_reward_errors": {
+    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection wit"
    },
-   "apr_pct": 5.465506055330801,
-   "apr_span_hours": 195.3311111111111,
-   "apr_source": "tape_rewards_cumulative",
+   "apr_pct": null,
+   "apr_span_hours": null,
+   "apr_source": null,
    "display": false
   },
   {
@@ -364,75 +334,15 @@
    "reward_tokens": [
     "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
    ],
-   "tape_backing": [
-    {
-     "seconds_ago": 0,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 3600,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 86400,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 172800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 604800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    }
-   ],
-   "tape_rewards": {
-    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": [
-     {
-      "seconds_ago": 0,
-      "cumulative": "482184255015",
-      "block_timestamp": 1795922816,
-      "value_per_share": "3365416937183"
-     },
-     {
-      "seconds_ago": 3600,
-      "cumulative": "466343845511",
-      "block_timestamp": 1795217724,
-      "value_per_share": "3254858407166"
-     },
-     {
-      "seconds_ago": 86400,
-      "cumulative": "466343845511",
-      "block_timestamp": 1795217724,
-      "value_per_share": "3254858407166"
-     },
-     {
-      "seconds_ago": 172800,
-      "cumulative": "466343845511",
-      "block_timestamp": 1795217724,
-      "value_per_share": "3254858407166"
-     },
-     {
-      "seconds_ago": 604800,
-      "cumulative": "466343845511",
-      "block_timestamp": 1795217724,
-      "value_per_share": "3254858407166"
-     }
-    ]
+   "tape_backing": null,
+   "tape_rewards": {},
+   "tape_backing_error": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre",
+   "tape_reward_errors": {
+    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre"
    },
-   "apr_pct": 1.3156618915064728,
-   "apr_span_hours": 195.85888888888888,
-   "apr_source": "tape_rewards_cumulative",
+   "apr_pct": null,
+   "apr_span_hours": null,
+   "apr_source": null,
    "display": false
   },
   {
@@ -457,75 +367,15 @@
    "reward_tokens": [
     "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
    ],
-   "tape_backing": [
-    {
-     "seconds_ago": 0,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 3600,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 86400,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 172800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 604800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    }
-   ],
-   "tape_rewards": {
-    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": [
-     {
-      "seconds_ago": 0,
-      "cumulative": "301254811356",
-      "block_timestamp": 1795922817,
-      "value_per_share": "3989566704512"
-     },
-     {
-      "seconds_ago": 3600,
-      "cumulative": "293189774922",
-      "block_timestamp": 1795216448,
-      "value_per_share": "3882760108857"
-     },
-     {
-      "seconds_ago": 86400,
-      "cumulative": "293189774922",
-      "block_timestamp": 1795216448,
-      "value_per_share": "3882760108857"
-     },
-     {
-      "seconds_ago": 172800,
-      "cumulative": "293189774922",
-      "block_timestamp": 1795216448,
-      "value_per_share": "3882760108857"
-     },
-     {
-      "seconds_ago": 604800,
-      "cumulative": "293189774922",
-      "block_timestamp": 1795216448,
-      "value_per_share": "3882760108857"
-     }
-    ]
+   "tape_backing": null,
+   "tape_rewards": {},
+   "tape_backing_error": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre",
+   "tape_reward_errors": {
+    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre"
    },
-   "apr_pct": 1.2687155575949258,
-   "apr_span_hours": 196.2136111111111,
-   "apr_source": "tape_rewards_cumulative",
+   "apr_pct": null,
+   "apr_span_hours": null,
+   "apr_source": null,
    "display": false
   },
   {
@@ -550,75 +400,15 @@
    "reward_tokens": [
     "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
    ],
-   "tape_backing": [
-    {
-     "seconds_ago": 0,
-     "cumulative": "11167360564713094497840",
-     "block_timestamp": 1795922817,
-     "value_per_share": "1006589584171179186594998298"
-    },
-    {
-     "seconds_ago": 3600,
-     "cumulative": "11134216837401705236844",
-     "block_timestamp": 1795894923,
-     "value_per_share": "1006570026874752748422598047"
-    },
-    {
-     "seconds_ago": 86400,
-     "cumulative": "10645702251562837097823",
-     "block_timestamp": 1795833724,
-     "value_per_share": "1006281766460523285866546887"
-    },
-    {
-     "seconds_ago": 172800,
-     "cumulative": "9003068931569097495786",
-     "block_timestamp": 1795747323,
-     "value_per_share": "1005312489032633560233845393"
-    },
-    {
-     "seconds_ago": 604800,
-     "cumulative": "6354376954928613946522",
-     "block_timestamp": 1795221720,
-     "value_per_share": "1003749561192840303334807925"
-    }
-   ],
-   "tape_rewards": {
-    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": [
-     {
-      "seconds_ago": 0,
-      "cumulative": "3945945409",
-      "block_timestamp": 1795922818,
-      "value_per_share": "2328406484155"
-     },
-     {
-      "seconds_ago": 3600,
-      "cumulative": "3945945409",
-      "block_timestamp": 1795916498,
-      "value_per_share": "2328406484155"
-     },
-     {
-      "seconds_ago": 86400,
-      "cumulative": "3920242829",
-      "block_timestamp": 1795650103,
-      "value_per_share": "2313240016369"
-     },
-     {
-      "seconds_ago": 172800,
-      "cumulative": "3920242829",
-      "block_timestamp": 1795650103,
-      "value_per_share": "2313240016369"
-     },
-     {
-      "seconds_ago": 604800,
-      "cumulative": "2020608446",
-      "block_timestamp": 1795308101,
-      "value_per_share": "1192311935409"
-     }
-    ]
+   "tape_backing": null,
+   "tape_rewards": {},
+   "tape_backing_error": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre",
+   "tape_reward_errors": {
+    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre"
    },
-   "apr_pct": 15.405804905126383,
-   "apr_span_hours": 170.75472222222223,
-   "apr_source": "tape_rewards_cumulative",
+   "apr_pct": null,
+   "apr_span_hours": null,
+   "apr_source": null,
    "display": false
   },
   {
@@ -643,75 +433,15 @@
    "reward_tokens": [
     "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
    ],
-   "tape_backing": [
-    {
-     "seconds_ago": 0,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 3600,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 86400,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 172800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 604800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    }
-   ],
-   "tape_rewards": {
-    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": [
-     {
-      "seconds_ago": 0,
-      "cumulative": "255152040987",
-      "block_timestamp": 1795922819,
-      "value_per_share": "7087556681867"
-     },
-     {
-      "seconds_ago": 3600,
-      "cumulative": "213287919531",
-      "block_timestamp": 1795205030,
-      "value_per_share": "5924664421206"
-     },
-     {
-      "seconds_ago": 86400,
-      "cumulative": "213287919531",
-      "block_timestamp": 1795205030,
-      "value_per_share": "5924664421206"
-     },
-     {
-      "seconds_ago": 172800,
-      "cumulative": "213287919531",
-      "block_timestamp": 1795205030,
-      "value_per_share": "5924664421206"
-     },
-     {
-      "seconds_ago": 604800,
-      "cumulative": "213287919531",
-      "block_timestamp": 1795205030,
-      "value_per_share": "5924664421206"
-     }
-    ]
+   "tape_backing": null,
+   "tape_rewards": {},
+   "tape_backing_error": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre",
+   "tape_reward_errors": {
+    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre"
    },
-   "apr_pct": 13.593788212848363,
-   "apr_span_hours": 199.38583333333332,
-   "apr_source": "tape_rewards_cumulative",
+   "apr_pct": null,
+   "apr_span_hours": null,
+   "apr_source": null,
    "display": false
   },
   {
@@ -736,75 +466,15 @@
    "reward_tokens": [
     "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
    ],
-   "tape_backing": [
-    {
-     "seconds_ago": 0,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 3600,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 86400,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 172800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 604800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    }
-   ],
-   "tape_rewards": {
-    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": [
-     {
-      "seconds_ago": 0,
-      "cumulative": "35468156914",
-      "block_timestamp": 1795922820,
-      "value_per_share": "7093653796840"
-     },
-     {
-      "seconds_ago": 3600,
-      "cumulative": "29604700010",
-      "block_timestamp": 1795204628,
-      "value_per_share": "5920958710639"
-     },
-     {
-      "seconds_ago": 86400,
-      "cumulative": "29604700010",
-      "block_timestamp": 1795204628,
-      "value_per_share": "5920958710639"
-     },
-     {
-      "seconds_ago": 172800,
-      "cumulative": "29604700010",
-      "block_timestamp": 1795204628,
-      "value_per_share": "5920958710639"
-     },
-     {
-      "seconds_ago": 604800,
-      "cumulative": "29604700010",
-      "block_timestamp": 1795204628,
-      "value_per_share": "5920958710639"
-     }
-    ]
+   "tape_backing": null,
+   "tape_rewards": {},
+   "tape_backing_error": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre",
+   "tape_reward_errors": {
+    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre"
    },
-   "apr_pct": 13.700685123136036,
-   "apr_span_hours": 199.49777777777777,
-   "apr_source": "tape_rewards_cumulative",
+   "apr_pct": null,
+   "apr_span_hours": null,
+   "apr_source": null,
    "display": false
   },
   {
@@ -815,54 +485,24 @@
    "closed": false,
    "token_id": 20365,
    "factory": "0xA5283582951ae0cF72bE4BEA54dA63D199264B78",
-   "amount_wei": "19257502372452272277844741",
-   "amount_aero": 19257502.372452274,
-   "idle_wei": "2845121090387735510682",
-   "idle_aero": 2845.121090387736,
-   "idle_share": 0.00014774091859688212,
-   "voting_wei": "19257502372452272277844741",
+   "amount_wei": "19257827432911199236800538",
+   "amount_aero": 19257827.4329112,
+   "idle_wei": "3170181549314694466479",
+   "idle_aero": 3170.1815493146946,
+   "idle_share": 0.00016461781892888522,
+   "voting_wei": "19257827432911199236800538",
    "total_shares_wei": "18833452701871847850037770",
-   "total_backing_wei": "19145546512567769657460509",
-   "backing_per_share": 1.0165712477492193,
+   "total_backing_wei": "19145871573026696616416306",
+   "backing_per_share": 1.0165885074872012,
    "pending_deposits": 83,
-   "pending_withdrawals": 25,
+   "pending_withdrawals": 26,
    "reward_tokens": [],
-   "tape_backing": [
-    {
-     "seconds_ago": 0,
-     "cumulative": "248249403010604806959779",
-     "block_timestamp": 1795922820,
-     "value_per_share": "1016571247749219289618144188"
-    },
-    {
-     "seconds_ago": 3600,
-     "cumulative": "247848913986598014368160",
-     "block_timestamp": 1795916536,
-     "value_per_share": "1016549994090294953874933611"
-    },
-    {
-     "seconds_ago": 86400,
-     "cumulative": "239447438016640200270595",
-     "block_timestamp": 1795833739,
-     "value_per_share": "1016104718239380781123864232"
-    },
-    {
-     "seconds_ago": 172800,
-     "cumulative": "226584624606275873442328",
-     "block_timestamp": 1795743742,
-     "value_per_share": "1015416665006398033428255322"
-    },
-    {
-     "seconds_ago": 604800,
-     "cumulative": "166888027281778173500316",
-     "block_timestamp": 1795308137,
-     "value_per_share": "1012069652485464134397719614"
-    }
-   ],
+   "tape_backing": null,
    "tape_rewards": {},
-   "apr_pct": 25.569825354361942,
-   "apr_span_hours": 170.74527777777777,
-   "apr_source": "tape_backing_growth",
+   "tape_backing_error": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre",
+   "apr_pct": null,
+   "apr_span_hours": null,
+   "apr_source": null,
    "display": true
   },
   {
@@ -887,75 +527,15 @@
    "reward_tokens": [
     "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
    ],
-   "tape_backing": [
-    {
-     "seconds_ago": 0,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 3600,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 86400,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 172800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 604800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    }
-   ],
-   "tape_rewards": {
-    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": [
-     {
-      "seconds_ago": 0,
-      "cumulative": "415642254461",
-      "block_timestamp": 1795922821,
-      "value_per_share": "7637994548423"
-     },
-     {
-      "seconds_ago": 3600,
-      "cumulative": "415117309140",
-      "block_timestamp": 1795916491,
-      "value_per_share": "7630097550781"
-     },
-     {
-      "seconds_ago": 86400,
-      "cumulative": "404046422108",
-      "block_timestamp": 1795833700,
-      "value_per_share": "7464036641375"
-     },
-     {
-      "seconds_ago": 172800,
-      "cumulative": "386442274226",
-      "block_timestamp": 1795747290,
-      "value_per_share": "7199343941902"
-     },
-     {
-      "seconds_ago": 604800,
-      "cumulative": "288584635404",
-      "block_timestamp": 1795308094,
-      "value_per_share": "5755032998491"
-     }
-    ]
+   "tape_backing": null,
+   "tape_rewards": {},
+   "tape_backing_error": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre",
+   "tape_reward_errors": {
+    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre"
    },
-   "apr_pct": 26.08940573895865,
-   "apr_span_hours": 170.7575,
-   "apr_source": "tape_rewards_cumulative",
+   "apr_pct": null,
+   "apr_span_hours": null,
+   "apr_source": null,
    "display": true
   },
   {
@@ -980,71 +560,11 @@
    "reward_tokens": [
     "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
    ],
-   "tape_backing": [
-    {
-     "seconds_ago": 0,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 3600,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 86400,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 172800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 604800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    }
-   ],
-   "tape_rewards": {
-    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": [
-     {
-      "seconds_ago": 0,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 3600,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 86400,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 172800,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 604800,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     }
-    ]
+   "tape_backing": null,
+   "tape_rewards": {},
+   "tape_backing_error": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre",
+   "tape_reward_errors": {
+    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre"
    },
    "apr_pct": null,
    "apr_span_hours": null,
@@ -1073,71 +593,11 @@
    "reward_tokens": [
     "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
    ],
-   "tape_backing": [
-    {
-     "seconds_ago": 0,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 3600,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 86400,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 172800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 604800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    }
-   ],
-   "tape_rewards": {
-    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": [
-     {
-      "seconds_ago": 0,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 3600,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 86400,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 172800,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 604800,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     }
-    ]
+   "tape_backing": null,
+   "tape_rewards": {},
+   "tape_backing_error": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre",
+   "tape_reward_errors": {
+    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre"
    },
    "apr_pct": null,
    "apr_span_hours": null,
@@ -1166,71 +626,11 @@
    "reward_tokens": [
     "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
    ],
-   "tape_backing": [
-    {
-     "seconds_ago": 0,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 3600,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 86400,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 172800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 604800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    }
-   ],
-   "tape_rewards": {
-    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": [
-     {
-      "seconds_ago": 0,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 3600,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 86400,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 172800,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 604800,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     }
-    ]
+   "tape_backing": null,
+   "tape_rewards": {},
+   "tape_backing_error": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre",
+   "tape_reward_errors": {
+    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre"
    },
    "apr_pct": null,
    "apr_span_hours": null,
@@ -1259,71 +659,11 @@
    "reward_tokens": [
     "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
    ],
-   "tape_backing": [
-    {
-     "seconds_ago": 0,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 3600,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 86400,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 172800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 604800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    }
-   ],
-   "tape_rewards": {
-    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": [
-     {
-      "seconds_ago": 0,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 3600,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 86400,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 172800,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 604800,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     }
-    ]
+   "tape_backing": null,
+   "tape_rewards": {},
+   "tape_backing_error": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre",
+   "tape_reward_errors": {
+    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre"
    },
    "apr_pct": null,
    "apr_span_hours": null,
@@ -1352,71 +692,11 @@
    "reward_tokens": [
     "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
    ],
-   "tape_backing": [
-    {
-     "seconds_ago": 0,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 3600,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 86400,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 172800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 604800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    }
-   ],
-   "tape_rewards": {
-    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": [
-     {
-      "seconds_ago": 0,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 3600,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 86400,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 172800,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 604800,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     }
-    ]
+   "tape_backing": null,
+   "tape_rewards": {},
+   "tape_backing_error": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre",
+   "tape_reward_errors": {
+    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre"
    },
    "apr_pct": null,
    "apr_span_hours": null,
@@ -1445,71 +725,11 @@
    "reward_tokens": [
     "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
    ],
-   "tape_backing": [
-    {
-     "seconds_ago": 0,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 3600,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 86400,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 172800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 604800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    }
-   ],
-   "tape_rewards": {
-    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": [
-     {
-      "seconds_ago": 0,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 3600,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 86400,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 172800,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 604800,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     }
-    ]
+   "tape_backing": null,
+   "tape_rewards": {},
+   "tape_backing_error": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre",
+   "tape_reward_errors": {
+    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre"
    },
    "apr_pct": null,
    "apr_span_hours": null,
@@ -1538,71 +758,11 @@
    "reward_tokens": [
     "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
    ],
-   "tape_backing": [
-    {
-     "seconds_ago": 0,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 3600,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 86400,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 172800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    },
-    {
-     "seconds_ago": 604800,
-     "cumulative": "0",
-     "block_timestamp": 0,
-     "value_per_share": "0"
-    }
-   ],
-   "tape_rewards": {
-    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": [
-     {
-      "seconds_ago": 0,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 3600,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 86400,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 172800,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     },
-     {
-      "seconds_ago": 604800,
-      "cumulative": "0",
-      "block_timestamp": 0,
-      "value_per_share": "0"
-     }
-    ]
+   "tape_backing": null,
+   "tape_rewards": {},
+   "tape_backing_error": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre",
+   "tape_reward_errors": {
+    "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": "HTTPSConnectionPool(host='base-rpc.publicnode.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='hatch-egre"
    },
    "apr_pct": null,
    "apr_span_hours": null,
