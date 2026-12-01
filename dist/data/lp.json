@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-01T15:24:44Z",
+ "generated_at": "2026-12-01T16:26:10Z",
  "source": "onchain",
- "aero_price_usd": 0.39612,
+ "aero_price_usd": 0.40414,
  "pools": [
   {
    "pair": "USDC/mUSDC",
@@ -23,9 +23,9 @@
    "fee": "0.31%",
    "chain": "Base",
    "type": "Basic Volatile",
-   "tvl": 21782240.59,
-   "aero_apr": 23.26,
-   "fees_apr": 8.35,
+   "tvl": 21966813.92,
+   "aero_apr": 23.53,
+   "fees_apr": 8.8,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -38,9 +38,9 @@
    "fee": "0.3%",
    "chain": "Base",
    "type": "Basic Volatile",
-   "tvl": 7693940.59,
-   "aero_apr": 22.26,
-   "fees_apr": 16.47,
+   "tvl": 7665821.23,
+   "aero_apr": 22.69,
+   "fees_apr": 16.09,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -50,12 +50,12 @@
   },
   {
    "pair": "WETH/USDC",
-   "fee": "0.12%",
+   "fee": "0.05%",
    "chain": "Base",
    "type": "CL50",
-   "tvl": 7440957.15,
-   "aero_apr": 197.07,
-   "fees_apr": 149.65,
+   "tvl": 7441679.16,
+   "aero_apr": 200.2,
+   "fees_apr": 150.71,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -64,43 +64,13 @@
    "gauge": "0x46a9dCa72D78366571bE583aa69C1DC16E6889fB"
   },
   {
-   "pair": "VVV/DIEM",
-   "fee": "0.27%",
-   "chain": "Base",
-   "type": "CL100",
-   "tvl": 6247483.35,
-   "aero_apr": 9.01,
-   "fees_apr": 7.56,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x8fC836D9650a9839E8e5c4EDC22912378779aD03",
-   "gauge": "0x6dCa50a328aC12bF9A475F81C9d351CcF77F61D2"
-  },
-  {
-   "pair": "USDC/USDT",
-   "fee": "<0.01%",
-   "chain": "Ethereum",
-   "type": "CL1",
-   "tvl": 5214107.49,
-   "aero_apr": 13.16,
-   "fees_apr": 3.24,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x2D90ebFfC87BBE29E4d78e7627adFE9D0f3D7978",
-   "gauge": "0x3142Ce317ea21B4e4121A8bbf04f51230da5c649"
-  },
-  {
    "pair": "WETH/cbBTC",
-   "fee": "0.08%",
+   "fee": "0.03%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 4783298.32,
-   "aero_apr": 148.31,
-   "fees_apr": 101.42,
+   "tvl": 6511380.47,
+   "aero_apr": 118.58,
+   "fees_apr": 75.94,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -109,13 +79,28 @@
    "gauge": "0x5b14d6D194E49330647eB4717010aDe1B1B3f8B5"
   },
   {
-   "pair": "USDC/cbBTC",
-   "fee": "0.07%",
+   "pair": "VVV/DIEM",
+   "fee": "0.27%",
    "chain": "Base",
    "type": "CL100",
-   "tvl": 4533247.76,
-   "aero_apr": 127.54,
-   "fees_apr": 109.07,
+   "tvl": 6243526.96,
+   "aero_apr": 9.35,
+   "fees_apr": 7.55,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x8fC836D9650a9839E8e5c4EDC22912378779aD03",
+   "gauge": "0x6dCa50a328aC12bF9A475F81C9d351CcF77F61D2"
+  },
+  {
+   "pair": "USDC/cbBTC",
+   "fee": "0.04%",
+   "chain": "Base",
+   "type": "CL100",
+   "tvl": 5783722.43,
+   "aero_apr": 102.97,
+   "fees_apr": 87.43,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -124,13 +109,58 @@
    "gauge": "0x4262b2d1415345b98E656a56c2f12cDBb1118539"
   },
   {
+   "pair": "AERO/USDC",
+   "fee": "1.05%",
+   "chain": "Base",
+   "type": "CL200",
+   "tvl": 5649862.53,
+   "aero_apr": 42.86,
+   "fees_apr": 16.21,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0xD0Acf293547457Fb4fE9eE32CA93e89497626816",
+   "gauge": "0x4A3B6A77B545584d870D4A6de446AAc4610c60D5"
+  },
+  {
+   "pair": "WETH/VVV",
+   "fee": "0.31%",
+   "chain": "Base",
+   "type": "CL100",
+   "tvl": 5370193.52,
+   "aero_apr": 128.41,
+   "fees_apr": 114.24,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0xdeBAEbE5B2729f7D62072b2eA40472d78d2C1626",
+   "gauge": "0xFc8922E268CCcbe8160e5C1AD546Af9705Cf0A61"
+  },
+  {
+   "pair": "USDC/USDT",
+   "fee": "<0.01%",
+   "chain": "Ethereum",
+   "type": "CL1",
+   "tvl": 5038329.71,
+   "aero_apr": 13.89,
+   "fees_apr": 3.61,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x2D90ebFfC87BBE29E4d78e7627adFE9D0f3D7978",
+   "gauge": "0x3142Ce317ea21B4e4121A8bbf04f51230da5c649"
+  },
+  {
    "pair": "USDC/cbBTC",
-   "fee": "0.07%",
+   "fee": "0.02%",
    "chain": "Base",
    "type": "CL50",
-   "tvl": 4503297.42,
-   "aero_apr": 125.42,
-   "fees_apr": 102.53,
+   "tvl": 4712496.84,
+   "aero_apr": 122.21,
+   "fees_apr": 100.64,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -143,9 +173,9 @@
    "fee": "<0.01%",
    "chain": "Base",
    "type": "CL1",
-   "tvl": 4350637.63,
-   "aero_apr": 165.45,
-   "fees_apr": 120.94,
+   "tvl": 4361853.66,
+   "aero_apr": 168.3,
+   "fees_apr": 120.59,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -158,9 +188,9 @@
    "fee": "0.3%",
    "chain": "Base",
    "type": "Basic Volatile",
-   "tvl": 4304359.47,
-   "aero_apr": 6.31,
-   "fees_apr": 5.53,
+   "tvl": 4296046.56,
+   "aero_apr": 6.27,
+   "fees_apr": 5.65,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -169,58 +199,13 @@
    "gauge": "0x1D12EF783D557393a2780CB39a9d288aDe8c13B6"
   },
   {
-   "pair": "WETH/VVV",
-   "fee": "0.31%",
-   "chain": "Base",
-   "type": "CL100",
-   "tvl": 4001928.95,
-   "aero_apr": 169.4,
-   "fees_apr": 160.77,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0xdeBAEbE5B2729f7D62072b2eA40472d78d2C1626",
-   "gauge": "0xFc8922E268CCcbe8160e5C1AD546Af9705Cf0A61"
-  },
-  {
-   "pair": "AERO/USDC",
-   "fee": "1.05%",
-   "chain": "Base",
-   "type": "CL200",
-   "tvl": 3716430.24,
-   "aero_apr": 63.86,
-   "fees_apr": 24.24,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0xD0Acf293547457Fb4fE9eE32CA93e89497626816",
-   "gauge": "0x4A3B6A77B545584d870D4A6de446AAc4610c60D5"
-  },
-  {
-   "pair": "AERO/fBOMB",
-   "fee": "2%",
-   "chain": "Base",
-   "type": "Basic Volatile",
-   "tvl": 2452515.73,
-   "aero_apr": 0.05,
-   "fees_apr": 1.53,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0x92DE3FC2E4E946684c000B186DA937D72F42Fb2E",
-   "gauge": "0x8097eBcc6CB9f6e61134896717caB0f6c2640A26"
-  },
-  {
    "pair": "AERO/WETH",
    "fee": "0.11%",
    "chain": "Base",
    "type": "CL200",
-   "tvl": 2305952.92,
-   "aero_apr": 190.04,
-   "fees_apr": 106.42,
+   "tvl": 2646427.57,
+   "aero_apr": 168.94,
+   "fees_apr": 96.27,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -229,11 +214,26 @@
    "gauge": "0xb1b27a2fa4E67a6d0Ee1aA9De97c8b1DDF54FDD4"
   },
   {
+   "pair": "AERO/fBOMB",
+   "fee": "2%",
+   "chain": "Base",
+   "type": "Basic Volatile",
+   "tvl": 2476512.05,
+   "aero_apr": 0.05,
+   "fees_apr": 1.51,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0x92DE3FC2E4E946684c000B186DA937D72F42Fb2E",
+   "gauge": "0x8097eBcc6CB9f6e61134896717caB0f6c2640A26"
+  },
+  {
    "pair": "USDT/USDC",
    "fee": "0.3%",
    "chain": "Base",
    "type": "CL50",
-   "tvl": 1988195.45,
+   "tvl": 1988197.23,
    "aero_apr": 0.0,
    "fees_apr": 0.0,
    "price_via": {
@@ -244,13 +244,43 @@
    "gauge": null
   },
   {
+   "pair": "WETH/USDC",
+   "fee": "0.06%",
+   "chain": "Base",
+   "type": "CL100",
+   "tvl": 1877429.31,
+   "aero_apr": 160.69,
+   "fees_apr": 117.31,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x2A430bEbD2082d8e05D56d64DEDE8944279bbC24",
+   "gauge": "0x14018f5AFaeCA44BB49d5036267d836723B57c91"
+  },
+  {
+   "pair": "WETH/VVV",
+   "fee": "0.71%",
+   "chain": "Base",
+   "type": "CL200",
+   "tvl": 1861401.07,
+   "aero_apr": 39.63,
+   "fees_apr": 41.79,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x9f11C9E86Ef74dD8Bc6b3eEfA9Ff20a96B7f3ffE",
+   "gauge": "0xf79BC641Fa325eCE8499D962B3C412295e711eeC"
+  },
+  {
    "pair": "USDC/NVDAc",
-   "fee": "0.08%",
+   "fee": "0.09%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 1775897.0,
-   "aero_apr": 441.99,
-   "fees_apr": 297.23,
+   "tvl": 1838792.5,
+   "aero_apr": 431.17,
+   "fees_apr": 287.73,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -263,7 +293,7 @@
    "fee": "1%",
    "chain": "Base",
    "type": "CL100",
-   "tvl": 1770487.04,
+   "tvl": 1770487.05,
    "aero_apr": 0.0,
    "fees_apr": 0.0,
    "price_via": {
@@ -278,9 +308,9 @@
    "fee": "0.05%",
    "chain": "Base",
    "type": "Basic Stable",
-   "tvl": 1655281.48,
-   "aero_apr": 17.78,
-   "fees_apr": 0.03,
+   "tvl": 1650582.01,
+   "aero_apr": 18.19,
+   "fees_apr": 0.06,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -289,28 +319,13 @@
    "gauge": "0xBd18BdD2C99cE1C8FaB955451b035CAa03184d75"
   },
   {
-   "pair": "USDC/USD\u20ae0",
-   "fee": "<0.01%",
-   "chain": "Arbitrum",
-   "type": "CL10",
-   "tvl": 1496867.75,
-   "aero_apr": 11.91,
-   "fees_apr": 1.51,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0x412cF90dc0e435E9f68d2d810B24fE7D2904085b",
-   "gauge": "0xB78E6CfC4c09304a21886701f32067E1630c30f0"
-  },
-  {
    "pair": "USDC/GOOGLc",
-   "fee": "0.02%",
+   "fee": "0.04%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 1496385.22,
-   "aero_apr": 133.14,
-   "fees_apr": 94.1,
+   "tvl": 1513240.81,
+   "aero_apr": 134.32,
+   "fees_apr": 92.61,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -319,13 +334,28 @@
    "gauge": "0x89D6eEF2f1403a4Bc045dC9F994e30F518ECbfe4"
   },
   {
+   "pair": "USDC/USD\u20ae0",
+   "fee": "<0.01%",
+   "chain": "Arbitrum",
+   "type": "CL10",
+   "tvl": 1491928.27,
+   "aero_apr": 12.2,
+   "fees_apr": 1.54,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0x412cF90dc0e435E9f68d2d810B24fE7D2904085b",
+   "gauge": "0xB78E6CfC4c09304a21886701f32067E1630c30f0"
+  },
+  {
    "pair": "USDG/USDC",
    "fee": "<0.01%",
    "chain": "Arbitrum",
    "type": "CL1",
-   "tvl": 1474659.73,
-   "aero_apr": 12.53,
-   "fees_apr": 1.2,
+   "tvl": 1474690.79,
+   "aero_apr": 12.78,
+   "fees_apr": 1.22,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -334,13 +364,28 @@
    "gauge": "0x2E956A98e993D8814f9088862be36cC8fC9E86Bc"
   },
   {
+   "pair": "USDC/cbZEC",
+   "fee": "0.15%",
+   "chain": "Base",
+   "type": "CL200",
+   "tvl": 1415753.99,
+   "aero_apr": 187.88,
+   "fees_apr": 148.35,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0xE7030bE388b8E247aBe0C9fa876673e83fBcBD3C",
+   "gauge": "0xCBa7452690663D6789C0115fe889C9da85Bf8c56"
+  },
+  {
    "pair": "cbETH/WETH",
    "fee": "<0.01%",
    "chain": "Base",
    "type": "CL1",
-   "tvl": 1344284.6,
-   "aero_apr": 2.97,
-   "fees_apr": 2.49,
+   "tvl": 1343971.08,
+   "aero_apr": 3.03,
+   "fees_apr": 2.51,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -350,12 +395,12 @@
   },
   {
    "pair": "USDC/AMZNc",
-   "fee": "0.02%",
+   "fee": "0.04%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 1286366.18,
-   "aero_apr": 147.22,
-   "fees_apr": 112.62,
+   "tvl": 1291647.52,
+   "aero_apr": 155.59,
+   "fees_apr": 114.91,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -365,12 +410,12 @@
   },
   {
    "pair": "WHYPE/KNTQ",
-   "fee": "0.44%",
+   "fee": "0.42%",
    "chain": "Elysium",
    "type": "CL200",
-   "tvl": 1248957.43,
-   "aero_apr": 103.58,
-   "fees_apr": 112.75,
+   "tvl": 1255968.33,
+   "aero_apr": 105.09,
+   "fees_apr": 112.8,
    "price_via": {
     "token0": "onchain",
     "token1": "onchain"
@@ -379,73 +424,13 @@
    "gauge": "0x6df1615c8c210f664934b6c0a590394CD3C89C77"
   },
   {
-   "pair": "WETH/USDC",
-   "fee": "0.15%",
-   "chain": "Base",
-   "type": "CL100",
-   "tvl": 1174806.11,
-   "aero_apr": 252.56,
-   "fees_apr": 185.78,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x2A430bEbD2082d8e05D56d64DEDE8944279bbC24",
-   "gauge": "0x14018f5AFaeCA44BB49d5036267d836723B57c91"
-  },
-  {
-   "pair": "WETH/USDG",
-   "fee": "0.03%",
-   "chain": "Robinhood",
-   "type": "CL50",
-   "tvl": 1170209.19,
-   "aero_apr": 421.3,
-   "fees_apr": 259.82,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x7615926023bb149f36095645C2a81DC367d39750",
-   "gauge": "0xe033F4Bd3D7Ccf537A2F954eCDC8eB1218e3B7a6"
-  },
-  {
-   "pair": "USDC/cbZEC",
-   "fee": "0.16%",
-   "chain": "Base",
-   "type": "CL200",
-   "tvl": 1155287.06,
-   "aero_apr": 227.7,
-   "fees_apr": 181.78,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0xE7030bE388b8E247aBe0C9fa876673e83fBcBD3C",
-   "gauge": "0xCBa7452690663D6789C0115fe889C9da85Bf8c56"
-  },
-  {
-   "pair": "AERO/WETH",
-   "fee": "1.05%",
-   "chain": "Base",
-   "type": "Basic Volatile",
-   "tvl": 1149348.82,
-   "aero_apr": 2.56,
-   "fees_apr": 2.55,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0xC04Ba378E83ff61cDb542ee4dA88e1241cC54E60",
-   "gauge": "0x25D0DaF0Efc41400e385b69Cd5376C3dd609a5b8"
-  },
-  {
    "pair": "USDC/SNDKc",
    "fee": "0.07%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 1113044.19,
-   "aero_apr": 417.65,
-   "fees_apr": 280.71,
+   "tvl": 1227522.78,
+   "aero_apr": 386.3,
+   "fees_apr": 263.7,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -454,13 +439,88 @@
    "gauge": "0xdeF20C7f935b5BAab283302EB248D023575c1862"
   },
   {
-   "pair": "USDC/SPCXc",
-   "fee": "0.02%",
+   "pair": "WETH/USDG",
+   "fee": "0.01%",
+   "chain": "Robinhood",
+   "type": "CL50",
+   "tvl": 1185197.64,
+   "aero_apr": 424.39,
+   "fees_apr": 262.1,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x7615926023bb149f36095645C2a81DC367d39750",
+   "gauge": "0xe033F4Bd3D7Ccf537A2F954eCDC8eB1218e3B7a6"
+  },
+  {
+   "pair": "AERO/WETH",
+   "fee": "1.05%",
+   "chain": "Base",
+   "type": "Basic Volatile",
+   "tvl": 1158689.0,
+   "aero_apr": 3.83,
+   "fees_apr": 2.76,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0xC04Ba378E83ff61cDb542ee4dA88e1241cC54E60",
+   "gauge": "0x25D0DaF0Efc41400e385b69Cd5376C3dd609a5b8"
+  },
+  {
+   "pair": "AERO/cbBTC",
+   "fee": "0.28%",
+   "chain": "Base",
+   "type": "CL200",
+   "tvl": 1150262.48,
+   "aero_apr": 58.51,
+   "fees_apr": 43.07,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0xe6A7317DF4A9a7540663B99A07d1e019CAa8Afa4",
+   "gauge": "0x347f2eEDD83Dc6b14116f0260403d67A21f47C30"
+  },
+  {
+   "pair": "WETH/AAVE",
+   "fee": "0.15%",
+   "chain": "Base",
+   "type": "CL200",
+   "tvl": 1130676.35,
+   "aero_apr": 67.25,
+   "fees_apr": 32.88,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x52C53a3232C84cB17b05349d68c9fd75df549e03",
+   "gauge": "0x25750d650F3fF6876BA80f9EAe47618A3dB95113"
+  },
+  {
+   "pair": "USDC/METAc",
+   "fee": "0.03%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 1057977.46,
-   "aero_apr": 147.35,
-   "fees_apr": 93.79,
+   "tvl": 1102719.71,
+   "aero_apr": 107.65,
+   "fees_apr": 68.86,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0xd072410fa13D242e1d53721Bcf7AF02e3455DC96",
+   "gauge": "0x45eca41693d06c50784b9564457b7741f2914BD3"
+  },
+  {
+   "pair": "USDC/SPCXc",
+   "fee": "0.06%",
+   "chain": "Base",
+   "type": "CL10",
+   "tvl": 1082959.76,
+   "aero_apr": 146.87,
+   "fees_apr": 91.64,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -470,12 +530,12 @@
   },
   {
    "pair": "WBTC/WETH",
-   "fee": "0.02%",
+   "fee": "0.04%",
    "chain": "Ethereum",
    "type": "CL10",
-   "tvl": 976453.77,
-   "aero_apr": 63.13,
-   "fees_apr": 44.25,
+   "tvl": 973518.17,
+   "aero_apr": 64.6,
+   "fees_apr": 44.99,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -484,43 +544,28 @@
    "gauge": "0xEEBdc9a01bfD04bFBC8CddEba91071F93b96b9Df"
   },
   {
-   "pair": "WETH/REI",
-   "fee": "1%",
-   "chain": "Base",
-   "type": "CL100",
-   "tvl": 905558.38,
-   "aero_apr": 3.68,
-   "fees_apr": 27.56,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0x8Ea1727d4EDE95a7Eb006A97aa315f122Fe0af5B",
-   "gauge": "0x9e2fC63b3AA22b9524000449D58d9beBaae8eF83"
-  },
-  {
-   "pair": "WETH/AAVE",
-   "fee": "0.15%",
+   "pair": "WETH/DRV",
+   "fee": "0.63%",
    "chain": "Base",
    "type": "CL200",
-   "tvl": 902394.09,
-   "aero_apr": 82.59,
-   "fees_apr": 40.83,
+   "tvl": 939478.53,
+   "aero_apr": 133.71,
+   "fees_apr": 148.37,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
    },
-   "pool": "0x52C53a3232C84cB17b05349d68c9fd75df549e03",
-   "gauge": "0x25750d650F3fF6876BA80f9EAe47618A3dB95113"
+   "pool": "0x2e8B5774887B71E4F806b6D4D9e6EB26CC4D17DA",
+   "gauge": "0x512138372510Fd89240fA78d3834f01614204B63"
   },
   {
    "pair": "USDC/WETH",
-   "fee": "0.03%",
+   "fee": "0.05%",
    "chain": "Ethereum",
    "type": "CL50",
-   "tvl": 875128.62,
-   "aero_apr": 377.89,
-   "fees_apr": 197.09,
+   "tvl": 901212.12,
+   "aero_apr": 374.38,
+   "fees_apr": 190.24,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -529,13 +574,43 @@
    "gauge": "0x9De929252c9017FE8A4Cd5986475a658aD87Ce33"
   },
   {
+   "pair": "WETH/REI",
+   "fee": "1%",
+   "chain": "Base",
+   "type": "CL100",
+   "tvl": 896142.95,
+   "aero_apr": 40.6,
+   "fees_apr": 26.76,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0x8Ea1727d4EDE95a7Eb006A97aa315f122Fe0af5B",
+   "gauge": "0x9e2fC63b3AA22b9524000449D58d9beBaae8eF83"
+  },
+  {
+   "pair": "WETH/MORPHO",
+   "fee": "0.27%",
+   "chain": "Base",
+   "type": "CL200",
+   "tvl": 870973.65,
+   "aero_apr": 41.85,
+   "fees_apr": 30.2,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x3626a7c07CF4a7EdEF2eC5d5d4B25bc8ab2C03F2",
+   "gauge": "0x694fDC6B6BFdF5186E04516F699D643dc4c5C9b4"
+  },
+  {
    "pair": "YFI/wstETH",
    "fee": "0.3%",
    "chain": "Base",
    "type": "Basic Volatile",
-   "tvl": 862764.6,
-   "aero_apr": 1.88,
-   "fees_apr": 1.25,
+   "tvl": 866778.9,
+   "aero_apr": 1.91,
+   "fees_apr": 1.31,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -548,9 +623,9 @@
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 855405.8,
-   "aero_apr": 4.02,
-   "fees_apr": 10.04,
+   "tvl": 854607.42,
+   "aero_apr": 4.11,
+   "fees_apr": 10.2,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -559,28 +634,13 @@
    "gauge": "0x48D58E28AB528f735f0d3E6746BEA74a757954b7"
   },
   {
-   "pair": "WETH/MORPHO",
-   "fee": "0.27%",
-   "chain": "Base",
-   "type": "CL200",
-   "tvl": 815685.82,
-   "aero_apr": 43.83,
-   "fees_apr": 26.43,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x3626a7c07CF4a7EdEF2eC5d5d4B25bc8ab2C03F2",
-   "gauge": "0x694fDC6B6BFdF5186E04516F699D643dc4c5C9b4"
-  },
-  {
    "pair": "USDC/WHYPE",
-   "fee": "0.12%",
+   "fee": "0.1%",
    "chain": "Elysium",
    "type": "CL100",
-   "tvl": 795157.45,
-   "aero_apr": 184.85,
-   "fees_apr": 322.24,
+   "tvl": 806465.88,
+   "aero_apr": 183.51,
+   "fees_apr": 322.72,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -593,9 +653,9 @@
    "fee": "<0.01%",
    "chain": "Ethereum",
    "type": "CL1",
-   "tvl": 793374.03,
-   "aero_apr": 21.95,
-   "fees_apr": 9.92,
+   "tvl": 793428.61,
+   "aero_apr": 22.39,
+   "fees_apr": 11.21,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -605,12 +665,12 @@
   },
   {
    "pair": "WETH/USDT",
-   "fee": "0.07%",
+   "fee": "0.08%",
    "chain": "Ethereum",
    "type": "CL50",
-   "tvl": 769498.47,
-   "aero_apr": 644.88,
-   "fees_apr": 334.66,
+   "tvl": 790121.38,
+   "aero_apr": 640.76,
+   "fees_apr": 325.15,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -620,18 +680,33 @@
   },
   {
    "pair": "AERO/USDC",
-   "fee": "0.03%",
+   "fee": "0.02%",
    "chain": "Base",
    "type": "CL100",
-   "tvl": 748592.96,
-   "aero_apr": 94.49,
-   "fees_apr": 71.7,
+   "tvl": 761502.82,
+   "aero_apr": 94.76,
+   "fees_apr": 73.11,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
    },
    "pool": "0x422dF9aa896e883c9CDcBad309C0785b7364A1cF",
    "gauge": "0x1E417f2Af612d2E9A951eDe32ca4B05A287B50de"
+  },
+  {
+   "pair": "USDG/USD\u20ae0",
+   "fee": "<0.01%",
+   "chain": "Arbitrum",
+   "type": "CL1",
+   "tvl": 754197.14,
+   "aero_apr": 25.09,
+   "fees_apr": 3.93,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0x81659867a8cE20BB57Be82FD9184F2fF1f887605",
+   "gauge": "0x1Ef39BD68e472d932aF1F3c79526F00CEd5D8b91"
   },
   {
    "pair": "VOLTA/WHYPE",
@@ -649,43 +724,13 @@
    "gauge": null
   },
   {
-   "pair": "USDG/USD\u20ae0",
-   "fee": "<0.01%",
-   "chain": "Arbitrum",
-   "type": "CL1",
-   "tvl": 743669.24,
-   "aero_apr": 24.94,
-   "fees_apr": 3.92,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0x81659867a8cE20BB57Be82FD9184F2fF1f887605",
-   "gauge": "0x1Ef39BD68e472d932aF1F3c79526F00CEd5D8b91"
-  },
-  {
-   "pair": "BOLD/USDC",
-   "fee": "0.04%",
-   "chain": "Ethereum",
-   "type": "CL1",
-   "tvl": 702470.16,
-   "aero_apr": 2.98,
-   "fees_apr": 5.23,
-   "price_via": {
-    "token0": "onchain",
-    "token1": "coinbase"
-   },
-   "pool": "0x82CCbB91C69E75037Bb972f28Cc01E704e325362",
-   "gauge": "0x839FfFbc1935b6ADd150D08403970D240Ed13A86"
-  },
-  {
    "pair": "USDC/ANTc",
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 699793.18,
-   "aero_apr": 443.68,
-   "fees_apr": 349.83,
+   "tvl": 738695.63,
+   "aero_apr": 435.47,
+   "fees_apr": 342.21,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -694,12 +739,27 @@
    "gauge": "0x5da48318C20e1fE4c0998ba138670F9B64E2F8b1"
   },
   {
+   "pair": "BOLD/USDC",
+   "fee": "0.04%",
+   "chain": "Ethereum",
+   "type": "CL1",
+   "tvl": 702504.34,
+   "aero_apr": 7.8,
+   "fees_apr": 5.45,
+   "price_via": {
+    "token0": "onchain",
+    "token1": "coinbase"
+   },
+   "pool": "0x82CCbB91C69E75037Bb972f28Cc01E704e325362",
+   "gauge": "0x839FfFbc1935b6ADd150D08403970D240Ed13A86"
+  },
+  {
    "pair": "USDC/MUSD",
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 695306.39,
-   "aero_apr": 0.23,
+   "tvl": 695308.08,
+   "aero_apr": 0.24,
    "fees_apr": 0.37,
    "price_via": {
     "token0": "coinbase",
@@ -728,9 +788,9 @@
    "fee": "1%",
    "chain": "Base",
    "type": "Basic Volatile",
-   "tvl": 672780.85,
-   "aero_apr": 4.88,
-   "fees_apr": 4.21,
+   "tvl": 672676.96,
+   "aero_apr": 4.36,
+   "fees_apr": 4.22,
    "price_via": {
     "token0": "onchain",
     "token1": "coinbase"
@@ -743,30 +803,15 @@
    "fee": "0.01%",
    "chain": "Base",
    "type": "CL1",
-   "tvl": 656862.05,
-   "aero_apr": 8.44,
-   "fees_apr": 40.69,
+   "tvl": 663455.53,
+   "aero_apr": 9.16,
+   "fees_apr": 40.84,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
    },
    "pool": "0x2aCFe5952EA0E78c73Ea7Ca5d709C3C1C13AB661",
    "gauge": "0xD882383F6B22294Fcfb87ed3872d136b97C57A8F"
-  },
-  {
-   "pair": "WETH/DRV",
-   "fee": "0.63%",
-   "chain": "Base",
-   "type": "CL200",
-   "tvl": 639405.18,
-   "aero_apr": 192.32,
-   "fees_apr": 216.59,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x2e8B5774887B71E4F806b6D4D9e6EB26CC4D17DA",
-   "gauge": "0x512138372510Fd89240fA78d3834f01614204B63"
   },
   {
    "pair": "USDC/P69",
@@ -848,9 +893,9 @@
    "fee": "1%",
    "chain": "Base",
    "type": "Basic Volatile",
-   "tvl": 630277.16,
-   "aero_apr": 0.39,
-   "fees_apr": 5.37,
+   "tvl": 627875.09,
+   "aero_apr": 0.4,
+   "fees_apr": 5.44,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -859,43 +904,13 @@
    "gauge": "0x1b9a4CBe66635ceF9288Bc2218734C2FB5E0a1E7"
   },
   {
-   "pair": "USDC/METAc",
-   "fee": "0.05%",
-   "chain": "Base",
-   "type": "CL10",
-   "tvl": 629677.52,
-   "aero_apr": 184.78,
-   "fees_apr": 117.29,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0xd072410fa13D242e1d53721Bcf7AF02e3455DC96",
-   "gauge": "0x45eca41693d06c50784b9564457b7741f2914BD3"
-  },
-  {
-   "pair": "WETH/DRV",
-   "fee": "0.3%",
-   "chain": "Base",
-   "type": "Basic Volatile",
-   "tvl": 608807.71,
-   "aero_apr": 4.04,
-   "fees_apr": 15.3,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x002Ae5AE3653A1E46387542c0f68c2dC2A687036",
-   "gauge": "0xf443C8450D4C995e8b031a78f6e811DFae9D26CA"
-  },
-  {
    "pair": "msUSD/msETH",
-   "fee": "0.27%",
+   "fee": "0.24%",
    "chain": "Base",
    "type": "CL200",
-   "tvl": 604252.33,
-   "aero_apr": 32.58,
-   "fees_apr": 14.23,
+   "tvl": 619618.93,
+   "aero_apr": 30.94,
+   "fees_apr": 14.47,
    "price_via": {
     "token0": "onchain",
     "token1": "spot_consensus"
@@ -904,28 +919,28 @@
    "gauge": "0x5c7974887d29Ad70aEf991Dc4D5eD51a60d108a9"
   },
   {
-   "pair": "AERO/cbBTC",
-   "fee": "0.28%",
+   "pair": "WETH/DRV",
+   "fee": "0.3%",
    "chain": "Base",
-   "type": "CL200",
-   "tvl": 596386.97,
-   "aero_apr": 103.29,
-   "fees_apr": 78.24,
+   "type": "Basic Volatile",
+   "tvl": 604601.96,
+   "aero_apr": 4.15,
+   "fees_apr": 15.43,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
    },
-   "pool": "0xe6A7317DF4A9a7540663B99A07d1e019CAa8Afa4",
-   "gauge": "0x347f2eEDD83Dc6b14116f0260403d67A21f47C30"
+   "pool": "0x002Ae5AE3653A1E46387542c0f68c2dC2A687036",
+   "gauge": "0xf443C8450D4C995e8b031a78f6e811DFae9D26CA"
   },
   {
    "pair": "WETH/EDEL",
    "fee": "0.7%",
    "chain": "Base",
    "type": "Basic Volatile",
-   "tvl": 596297.03,
-   "aero_apr": 3.68,
-   "fees_apr": 55.46,
+   "tvl": 594540.08,
+   "aero_apr": 3.75,
+   "fees_apr": 55.01,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -938,9 +953,9 @@
    "fee": "1%",
    "chain": "Base",
    "type": "CL100",
-   "tvl": 585364.77,
+   "tvl": 584116.25,
    "aero_apr": 0.0,
-   "fees_apr": 4.02,
+   "fees_apr": 3.98,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -953,9 +968,9 @@
    "fee": "0.03%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 552722.73,
-   "aero_apr": 55.65,
-   "fees_apr": 44.86,
+   "tvl": 577738.95,
+   "aero_apr": 64.32,
+   "fees_apr": 43.69,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -964,28 +979,13 @@
    "gauge": "0xfA66E7f39CD27F2C16ad25080E57e30BA2abf043"
   },
   {
-   "pair": "WETH/cbXRP",
-   "fee": "0.03%",
-   "chain": "Base",
-   "type": "CL100",
-   "tvl": 544005.53,
-   "aero_apr": 52.78,
-   "fees_apr": 47.91,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0xf0844016F0E92099D3D56ee13c6A50Df59E08781",
-   "gauge": "0xe300153B7A51C02a47cb8b78C76f97E7bc5ddBe7"
-  },
-  {
    "pair": "USDC/MUc",
    "fee": "0.03%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 533250.24,
-   "aero_apr": 247.05,
-   "fees_apr": 165.63,
+   "tvl": 554827.69,
+   "aero_apr": 238.07,
+   "fees_apr": 161.47,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -994,13 +994,43 @@
    "gauge": "0x8b5670678192519C9847D235011c82A34aee495d"
   },
   {
+   "pair": "USDC/WETH",
+   "fee": "0.14%",
+   "chain": "OP Mainnet",
+   "type": "CL100",
+   "tvl": 551338.1,
+   "aero_apr": 93.4,
+   "fees_apr": 52.28,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0xcA231D91eC00385a54e541f504617d2197f9B7c3",
+   "gauge": "0x8F6a9ea8304Fe2c16a6a11f31ABa71F2c526cFd9"
+  },
+  {
+   "pair": "SPY/USDG",
+   "fee": "0.02%",
+   "chain": "Robinhood",
+   "type": "CL10",
+   "tvl": 533899.26,
+   "aero_apr": 103.47,
+   "fees_apr": 45.95,
+   "price_via": {
+    "token0": "onchain",
+    "token1": "coinbase"
+   },
+   "pool": "0x4A9b7cCBa4a3CD9Ee604AfA95d3DfA77D0d593e5",
+   "gauge": "0x77723be829731F95E5ec31304FAd1A238C84B660"
+  },
+  {
    "pair": "USDG/META",
-   "fee": "0.21%",
+   "fee": "0.23%",
    "chain": "Robinhood",
    "type": "CL100",
-   "tvl": 519044.94,
-   "aero_apr": 137.75,
-   "fees_apr": 132.46,
+   "tvl": 520072.03,
+   "aero_apr": 140.26,
+   "fees_apr": 139.08,
    "price_via": {
     "token0": "coinbase",
     "token1": "spot_consensus"
@@ -1009,11 +1039,41 @@
    "gauge": "0x32580FbfAee8Fcc2748fbcb831b562F3CBCA8130"
   },
   {
+   "pair": "WETH/cbXRP",
+   "fee": "0.03%",
+   "chain": "Base",
+   "type": "CL100",
+   "tvl": 518988.37,
+   "aero_apr": 55.63,
+   "fees_apr": 51.74,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0xf0844016F0E92099D3D56ee13c6A50Df59E08781",
+   "gauge": "0xe300153B7A51C02a47cb8b78C76f97E7bc5ddBe7"
+  },
+  {
+   "pair": "AVNT/USDC",
+   "fee": "0.25%",
+   "chain": "Base",
+   "type": "CL1",
+   "tvl": 506723.09,
+   "aero_apr": 80.27,
+   "fees_apr": 69.42,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x67b3cf9f0B878eAC7aa6cC118Cd17f4FcE7bCEaC",
+   "gauge": "0xA1671ce478048118a515C59AAcb625cA51e9E832"
+  },
+  {
    "pair": "LINK/WLINK",
    "fee": "0.3%",
    "chain": "Base",
    "type": "CL50",
-   "tvl": 506027.07,
+   "tvl": 506553.23,
    "aero_apr": 0.0,
    "fees_apr": 0.0,
    "price_via": {
@@ -1024,58 +1084,13 @@
    "gauge": null
   },
   {
-   "pair": "AVNT/USDC",
-   "fee": "0.26%",
-   "chain": "Base",
-   "type": "CL1",
-   "tvl": 504006.8,
-   "aero_apr": 78.95,
-   "fees_apr": 68.19,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x67b3cf9f0B878eAC7aa6cC118Cd17f4FcE7bCEaC",
-   "gauge": "0xA1671ce478048118a515C59AAcb625cA51e9E832"
-  },
-  {
-   "pair": "USDe/USDC",
-   "fee": "<0.01%",
-   "chain": "Ethereum",
-   "type": "CL10",
-   "tvl": 497786.75,
-   "aero_apr": 12.39,
-   "fees_apr": 5.44,
-   "price_via": {
-    "token0": "onchain",
-    "token1": "coinbase"
-   },
-   "pool": "0x37e4734317EfABe114B56eaDEda8CeF5c35B4009",
-   "gauge": "0xBC694fc46324791d75762e44d5D8CDCc00E2F053"
-  },
-  {
-   "pair": "XSGD/USDC",
-   "fee": "0.03%",
-   "chain": "Base",
-   "type": "CL1",
-   "tvl": 497086.31,
-   "aero_apr": 6.67,
-   "fees_apr": 7.17,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x08537Fb017485dAb8bdd9AF3fb7d9Cd56e98CB61",
-   "gauge": "0x8901f15131491296e76a60eE70e43150B7ae75C6"
-  },
-  {
    "pair": "WETH/ZEN",
    "fee": "0.11%",
    "chain": "Base",
    "type": "CL100",
-   "tvl": 496521.03,
-   "aero_apr": 19.97,
-   "fees_apr": 25.45,
+   "tvl": 504634.95,
+   "aero_apr": 21.96,
+   "fees_apr": 25.86,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -1084,13 +1099,28 @@
    "gauge": "0xFde616C287A8BB1E9fae41557CCF415AFfCa4140"
   },
   {
+   "pair": "USDe/USDC",
+   "fee": "<0.01%",
+   "chain": "Ethereum",
+   "type": "CL10",
+   "tvl": 497819.43,
+   "aero_apr": 12.64,
+   "fees_apr": 6.73,
+   "price_via": {
+    "token0": "onchain",
+    "token1": "coinbase"
+   },
+   "pool": "0x37e4734317EfABe114B56eaDEda8CeF5c35B4009",
+   "gauge": "0xBC694fc46324791d75762e44d5D8CDCc00E2F053"
+  },
+  {
    "pair": "fxUSD/USDC",
    "fee": "<0.01%",
    "chain": "Ethereum",
    "type": "CL1",
-   "tvl": 496489.4,
-   "aero_apr": 23.81,
-   "fees_apr": 11.03,
+   "tvl": 496491.4,
+   "aero_apr": 24.29,
+   "fees_apr": 11.8,
    "price_via": {
     "token0": "onchain",
     "token1": "coinbase"
@@ -1103,9 +1133,9 @@
    "fee": "0.02%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 493702.27,
-   "aero_apr": 210.94,
-   "fees_apr": 165.22,
+   "tvl": 492922.05,
+   "aero_apr": 212.69,
+   "fees_apr": 168.36,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -1114,13 +1144,28 @@
    "gauge": "0x81189366762Ce456DB7CF81181785bf22B5baEC6"
   },
   {
+   "pair": "XSGD/USDC",
+   "fee": "0.03%",
+   "chain": "Base",
+   "type": "CL1",
+   "tvl": 483128.63,
+   "aero_apr": 7.0,
+   "fees_apr": 7.51,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x08537Fb017485dAb8bdd9AF3fb7d9Cd56e98CB61",
+   "gauge": "0x8901f15131491296e76a60eE70e43150B7ae75C6"
+  },
+  {
    "pair": "WETH/B3",
    "fee": "0.32%",
    "chain": "Base",
    "type": "CL100",
-   "tvl": 475059.97,
-   "aero_apr": 35.85,
-   "fees_apr": 48.18,
+   "tvl": 474730.15,
+   "aero_apr": 37.3,
+   "fees_apr": 47.83,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -1133,9 +1178,9 @@
    "fee": "0.05%",
    "chain": "OP Mainnet",
    "type": "CL10",
-   "tvl": 463689.74,
-   "aero_apr": 59.14,
-   "fees_apr": 47.04,
+   "tvl": 462647.07,
+   "aero_apr": 60.47,
+   "fees_apr": 47.9,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -1144,28 +1189,13 @@
    "gauge": "0x9Be126eCbf42aBd2444C3bFbad1Ac6Ed78B37C05"
   },
   {
-   "pair": "SPY/USDG",
-   "fee": "0.06%",
-   "chain": "Robinhood",
-   "type": "CL10",
-   "tvl": 458504.14,
-   "aero_apr": 118.1,
-   "fees_apr": 52.52,
-   "price_via": {
-    "token0": "onchain",
-    "token1": "coinbase"
-   },
-   "pool": "0x4A9b7cCBa4a3CD9Ee604AfA95d3DfA77D0d593e5",
-   "gauge": "0x77723be829731F95E5ec31304FAd1A238C84B660"
-  },
-  {
    "pair": "WETH/EURC",
-   "fee": "0.13%",
+   "fee": "0.05%",
    "chain": "Base",
    "type": "CL100",
-   "tvl": 443437.11,
-   "aero_apr": 53.79,
-   "fees_apr": 34.47,
+   "tvl": 442120.61,
+   "aero_apr": 55.04,
+   "fees_apr": 35.37,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -1174,28 +1204,13 @@
    "gauge": "0x2cD47Ba367766a8a5ab641825fbf4A3a29e92ec9"
   },
   {
-   "pair": "WETH/SERV",
-   "fee": "1.5%",
-   "chain": "Base",
-   "type": "CL200",
-   "tvl": 429364.66,
-   "aero_apr": 3.18,
-   "fees_apr": 29.02,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0xF59bA5bD7F8BdCf68618694092395420b4097d92",
-   "gauge": "0x19d322f3374D69B46701eA530575Fde6A5569a07"
-  },
-  {
    "pair": "wstETH/WETH",
    "fee": "<0.01%",
    "chain": "Ethereum",
    "type": "CL1",
-   "tvl": 423692.9,
-   "aero_apr": 11.88,
-   "fees_apr": 14.12,
+   "tvl": 422333.38,
+   "aero_apr": 12.16,
+   "fees_apr": 14.07,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -1204,13 +1219,28 @@
    "gauge": "0xF02Cf50e7c7A8D44D59521905FDA6793821BE91F"
   },
   {
+   "pair": "WETH/SERV",
+   "fee": "1.5%",
+   "chain": "Base",
+   "type": "CL200",
+   "tvl": 417116.79,
+   "aero_apr": 3.5,
+   "fees_apr": 29.72,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0xF59bA5bD7F8BdCf68618694092395420b4097d92",
+   "gauge": "0x19d322f3374D69B46701eA530575Fde6A5569a07"
+  },
+  {
    "pair": "USDC/MSTRc",
-   "fee": "0.02%",
+   "fee": "0.03%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 407867.07,
-   "aero_apr": 475.33,
-   "fees_apr": 311.04,
+   "tvl": 412401.45,
+   "aero_apr": 480.48,
+   "fees_apr": 317.47,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -1219,13 +1249,28 @@
    "gauge": "0xa958059616fAE8Cc0778662b3F033AFa582d7576"
   },
   {
+   "pair": "USDC/MSFTc",
+   "fee": "0.04%",
+   "chain": "Base",
+   "type": "CL10",
+   "tvl": 412031.19,
+   "aero_apr": 179.57,
+   "fees_apr": 131.51,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0x2740C0faAb738F6e346e545fDE02aEF9B1A01ee7",
+   "gauge": "0xf174d6dE66b1b5d5343b95a46B206A043b131283"
+  },
+  {
    "pair": "USDC/VVV",
-   "fee": "0.23%",
+   "fee": "0.21%",
    "chain": "Base",
    "type": "CL50",
-   "tvl": 406833.3,
-   "aero_apr": 213.65,
-   "fees_apr": 300.54,
+   "tvl": 408490.57,
+   "aero_apr": 212.76,
+   "fees_apr": 296.84,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -1234,28 +1279,28 @@
    "gauge": "0xB16Dfcc911Ec996273bf8AEa481aE0AC202fBdEA"
   },
   {
-   "pair": "WETH/OP",
-   "fee": "0.05%",
-   "chain": "OP Mainnet",
+   "pair": "USDC/cbHYPE",
+   "fee": "0.2%",
+   "chain": "Base",
    "type": "CL100",
-   "tvl": 406391.98,
-   "aero_apr": 22.03,
-   "fees_apr": 15.46,
+   "tvl": 406210.4,
+   "aero_apr": 747.06,
+   "fees_apr": 656.73,
    "price_via": {
     "token0": "coinbase",
-    "token1": "coinbase"
+    "token1": "onchain"
    },
-   "pool": "0x36B34113Cd2dAEF6782558Ac1647B70407afAEb3",
-   "gauge": "0xfbBF157d2CD3e4AAe26ad43f90bc70fEEe608148"
+   "pool": "0xd80F5C0c76818cC52F0056d51713faCC12311BC2",
+   "gauge": "0xa06FD10Bb776E511c46243C03BAA3427f5bF656f"
   },
   {
    "pair": "EURC/USDC",
    "fee": "<0.01%",
    "chain": "Base",
    "type": "CL50",
-   "tvl": 405155.83,
-   "aero_apr": 6.05,
-   "fees_apr": 4.75,
+   "tvl": 405257.2,
+   "aero_apr": 6.17,
+   "fees_apr": 5.1,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -1265,12 +1310,12 @@
   },
   {
    "pair": "USDG/NVDA",
-   "fee": "0.02%",
+   "fee": "0.05%",
    "chain": "Robinhood",
    "type": "CL10",
-   "tvl": 396775.78,
-   "aero_apr": 167.09,
-   "fees_apr": 126.92,
+   "tvl": 402351.31,
+   "aero_apr": 168.11,
+   "fees_apr": 126.61,
    "price_via": {
     "token0": "coinbase",
     "token1": "spot_consensus"
@@ -1279,28 +1324,13 @@
    "gauge": "0x5874f5B8728776993de4C90c61473D76EeaB90db"
   },
   {
-   "pair": "USDC/MSFTc",
-   "fee": "0.04%",
-   "chain": "Base",
-   "type": "CL10",
-   "tvl": 383405.68,
-   "aero_apr": 184.62,
-   "fees_apr": 139.81,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0x2740C0faAb738F6e346e545fDE02aEF9B1A01ee7",
-   "gauge": "0xf174d6dE66b1b5d5343b95a46B206A043b131283"
-  },
-  {
    "pair": "USDC/TSLAc",
    "fee": "0.03%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 374163.81,
-   "aero_apr": 239.75,
-   "fees_apr": 152.94,
+   "tvl": 395054.37,
+   "aero_apr": 231.67,
+   "fees_apr": 146.66,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -1309,13 +1339,43 @@
    "gauge": "0x9d32ce3252b817BA708E959562c1a43ffE70C893"
   },
   {
+   "pair": "WETH/OP",
+   "fee": "0.03%",
+   "chain": "OP Mainnet",
+   "type": "CL100",
+   "tvl": 389113.7,
+   "aero_apr": 27.45,
+   "fees_apr": 15.77,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x36B34113Cd2dAEF6782558Ac1647B70407afAEb3",
+   "gauge": "0xfbBF157d2CD3e4AAe26ad43f90bc70fEEe608148"
+  },
+  {
+   "pair": "SPCX/USDG",
+   "fee": "0.03%",
+   "chain": "Robinhood",
+   "type": "CL50",
+   "tvl": 383006.03,
+   "aero_apr": 363.15,
+   "fees_apr": 180.1,
+   "price_via": {
+    "token0": "onchain",
+    "token1": "coinbase"
+   },
+   "pool": "0x79aC9e4F5382B2157Ad06cE57392aD3677A09C83",
+   "gauge": "0x8f9C022A1e2CE1AB8aE0CBF69E95B2207e33632F"
+  },
+  {
    "pair": "WETH/msETH",
    "fee": "0.05%",
    "chain": "Base",
    "type": "Basic Stable",
-   "tvl": 373051.78,
-   "aero_apr": 9.61,
-   "fees_apr": 0.22,
+   "tvl": 377340.04,
+   "aero_apr": 9.69,
+   "fees_apr": 0.23,
    "price_via": {
     "token0": "coinbase",
     "token1": "spot_consensus"
@@ -1328,9 +1388,9 @@
    "fee": "0.03%",
    "chain": "Ethereum",
    "type": "CL1",
-   "tvl": 359775.56,
-   "aero_apr": 25.91,
-   "fees_apr": 22.3,
+   "tvl": 371354.16,
+   "aero_apr": 25.61,
+   "fees_apr": 23.12,
    "price_via": {
     "token0": "onchain",
     "token1": "coinbase"
@@ -1339,28 +1399,13 @@
    "gauge": "0x22fFD83351D523F81f92193Ae408A4cDb7d9a7A4"
   },
   {
-   "pair": "DOLA/USDC",
-   "fee": "0.01%",
-   "chain": "Ethereum",
-   "type": "CL1",
-   "tvl": 359421.5,
-   "aero_apr": 43.31,
-   "fees_apr": 6.67,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x8751b7494B206c73A49BA034225EF36466569545",
-   "gauge": "0x6dc4417b7Ff0dE51aa106bB33B854A9980a6dFC1"
-  },
-  {
    "pair": "UP/cbBTC",
    "fee": "1%",
    "chain": "Base",
    "type": "CL100",
-   "tvl": 358282.95,
-   "aero_apr": 35.42,
-   "fees_apr": 105.3,
+   "tvl": 370610.96,
+   "aero_apr": 33.61,
+   "fees_apr": 103.41,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -1369,28 +1414,28 @@
    "gauge": "0x5Aa337B53C6b866D255542f834Ae80109cE292b4"
   },
   {
-   "pair": "WETH/USDC",
-   "fee": "0.02%",
-   "chain": "Arc",
-   "type": "CL50",
-   "tvl": 351515.73,
-   "aero_apr": 56.0,
-   "fees_apr": 40.66,
+   "pair": "DOLA/USDC",
+   "fee": "0.01%",
+   "chain": "Ethereum",
+   "type": "CL1",
+   "tvl": 359431.76,
+   "aero_apr": 44.19,
+   "fees_apr": 6.74,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
    },
-   "pool": "0xAd5eea00214715cce97cdc4D0D13E9Ee2B57EacE",
-   "gauge": "0xD74d3B50d21365243fb4d9b9ACf29B804cA0C3f3"
+   "pool": "0x8751b7494B206c73A49BA034225EF36466569545",
+   "gauge": "0x6dc4417b7Ff0dE51aa106bB33B854A9980a6dFC1"
   },
   {
    "pair": "VFY/ZEN",
    "fee": "0.3%",
    "chain": "Base",
    "type": "CL50",
-   "tvl": 345570.42,
-   "aero_apr": 0.72,
-   "fees_apr": 2.13,
+   "tvl": 350439.73,
+   "aero_apr": 0.73,
+   "fees_apr": 2.2,
    "price_via": {
     "token0": "onchain",
     "token1": "coinbase"
@@ -1399,73 +1444,28 @@
    "gauge": "0xD3d2A7084e971f9bbCd16EC25bBFB246540734d6"
   },
   {
-   "pair": "SPCX/USDG",
-   "fee": "0.07%",
-   "chain": "Robinhood",
-   "type": "CL50",
-   "tvl": 339382.33,
-   "aero_apr": 401.71,
-   "fees_apr": 200.57,
-   "price_via": {
-    "token0": "onchain",
-    "token1": "coinbase"
-   },
-   "pool": "0x79aC9e4F5382B2157Ad06cE57392aD3677A09C83",
-   "gauge": "0x8f9C022A1e2CE1AB8aE0CBF69E95B2207e33632F"
-  },
-  {
-   "pair": "USDC/WETH",
+   "pair": "WETH/USDC",
    "fee": "0.1%",
-   "chain": "OP Mainnet",
-   "type": "CL100",
-   "tvl": 327313.71,
-   "aero_apr": 154.2,
-   "fees_apr": 86.86,
+   "chain": "Arc",
+   "type": "CL50",
+   "tvl": 350399.91,
+   "aero_apr": 57.32,
+   "fees_apr": 41.77,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
    },
-   "pool": "0xcA231D91eC00385a54e541f504617d2197f9B7c3",
-   "gauge": "0x8F6a9ea8304Fe2c16a6a11f31ABa71F2c526cFd9"
-  },
-  {
-   "pair": "USDC/INFI",
-   "fee": "0.01%",
-   "chain": "Base",
-   "type": "CL100",
-   "tvl": 324994.9,
-   "aero_apr": 107.76,
-   "fees_apr": 2.68,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0xeDb67E8E9F77b8e48A4Ff81b376699D5c8ba2C98",
-   "gauge": "0x015000EcBBDe71A684cE8b7454B44e8b478E5C5B"
-  },
-  {
-   "pair": "XDP/USDC",
-   "fee": "<0.01%",
-   "chain": "Base",
-   "type": "CL200",
-   "tvl": 324128.72,
-   "aero_apr": 57.81,
-   "fees_apr": 9.04,
-   "price_via": {
-    "token0": "onchain",
-    "token1": "coinbase"
-   },
-   "pool": "0xC3CBFbaab532a04E36b6F901D725EaA5113FD781",
-   "gauge": "0x82a22544534ad422F6588Fb44d38F86a0C9Bf20D"
+   "pool": "0xAd5eea00214715cce97cdc4D0D13E9Ee2B57EacE",
+   "gauge": "0xD74d3B50d21365243fb4d9b9ACf29B804cA0C3f3"
   },
   {
    "pair": "USDC/PLTRc",
-   "fee": "0.09%",
+   "fee": "0.04%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 323943.96,
-   "aero_apr": 47.91,
-   "fees_apr": 41.97,
+   "tvl": 334689.9,
+   "aero_apr": 47.31,
+   "fees_apr": 40.65,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -1474,43 +1474,13 @@
    "gauge": "0x81C1C1c657BeBcA536C4858661Bb0A55De80D768"
   },
   {
-   "pair": "USDC/INFI",
-   "fee": "0.01%",
-   "chain": "Ethereum",
-   "type": "CL100",
-   "tvl": 321937.84,
-   "aero_apr": 0.2,
-   "fees_apr": 25.54,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0xDB34dddb2EDc931ae2724Ed2a42Ad24fa6605cBB",
-   "gauge": "0xC9A4D5426786898b1dc2Ca218fe2D4bc09F3d10e"
-  },
-  {
-   "pair": "USDC/EURC",
-   "fee": "0.03%",
-   "chain": "Arc",
-   "type": "CL1",
-   "tvl": 321540.02,
-   "aero_apr": 14.35,
-   "fees_apr": 14.04,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x6F57B4C22155ceF09F17184c954f227FF0493742",
-   "gauge": "0x1dcc3AC4a70985Ea37208Da4ebc2E1E207821e03"
-  },
-  {
    "pair": "USDC/AMDc",
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 319392.92,
-   "aero_apr": 475.05,
-   "fees_apr": 342.05,
+   "tvl": 331154.17,
+   "aero_apr": 467.42,
+   "fees_apr": 332.05,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -1519,13 +1489,88 @@
    "gauge": "0xc4b5393D65A94B35442512E6b94670267a59aCC5"
   },
   {
+   "pair": "USDC/INFI",
+   "fee": "2.56%",
+   "chain": "Ethereum",
+   "type": "CL100",
+   "tvl": 330772.57,
+   "aero_apr": 0.2,
+   "fees_apr": 24.83,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0xDB34dddb2EDc931ae2724Ed2a42Ad24fa6605cBB",
+   "gauge": "0xC9A4D5426786898b1dc2Ca218fe2D4bc09F3d10e"
+  },
+  {
+   "pair": "XDP/USDC",
+   "fee": "<0.01%",
+   "chain": "Base",
+   "type": "CL200",
+   "tvl": 324440.0,
+   "aero_apr": 57.75,
+   "fees_apr": 9.14,
+   "price_via": {
+    "token0": "onchain",
+    "token1": "coinbase"
+   },
+   "pool": "0xC3CBFbaab532a04E36b6F901D725EaA5113FD781",
+   "gauge": "0x82a22544534ad422F6588Fb44d38F86a0C9Bf20D"
+  },
+  {
+   "pair": "USDC/INFI",
+   "fee": "0.01%",
+   "chain": "Base",
+   "type": "CL100",
+   "tvl": 322238.02,
+   "aero_apr": 105.65,
+   "fees_apr": 2.7,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0xeDb67E8E9F77b8e48A4Ff81b376699D5c8ba2C98",
+   "gauge": "0x015000EcBBDe71A684cE8b7454B44e8b478E5C5B"
+  },
+  {
+   "pair": "USDC/AAPLc",
+   "fee": "0.02%",
+   "chain": "Base",
+   "type": "CL10",
+   "tvl": 321154.94,
+   "aero_apr": 330.75,
+   "fees_apr": 225.73,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0xF5FCB9CDAFcE67d50AfEf298F88E709d2B946BA6",
+   "gauge": "0xe7977774210874FC95e2975b799906Cc3Bbfa399"
+  },
+  {
+   "pair": "USDC/EURC",
+   "fee": "0.03%",
+   "chain": "Arc",
+   "type": "CL1",
+   "tvl": 311500.24,
+   "aero_apr": 15.11,
+   "fees_apr": 15.79,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x6F57B4C22155ceF09F17184c954f227FF0493742",
+   "gauge": "0x1dcc3AC4a70985Ea37208Da4ebc2E1E207821e03"
+  },
+  {
    "pair": "EURC/USDC",
    "fee": "<0.01%",
    "chain": "Base",
    "type": "CL1",
-   "tvl": 308161.06,
-   "aero_apr": 30.52,
-   "fees_apr": 26.12,
+   "tvl": 308215.01,
+   "aero_apr": 32.21,
+   "fees_apr": 27.24,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -1534,27 +1579,42 @@
    "gauge": "0xC9fbA11eFd440c8E99B8Cf9F24b99559e12bD178"
   },
   {
-   "pair": "USDC/cbHYPE",
-   "fee": "0.23%",
-   "chain": "Base",
-   "type": "CL100",
-   "tvl": 303615.38,
-   "aero_apr": 987.19,
-   "fees_apr": 883.06,
+   "pair": "WBTC/USDT",
+   "fee": "0.07%",
+   "chain": "Ethereum",
+   "type": "CL10",
+   "tvl": 306868.71,
+   "aero_apr": 83.21,
+   "fees_apr": 55.6,
    "price_via": {
     "token0": "coinbase",
-    "token1": "onchain"
+    "token1": "coinbase"
    },
-   "pool": "0xd80F5C0c76818cC52F0056d51713faCC12311BC2",
-   "gauge": "0xa06FD10Bb776E511c46243C03BAA3427f5bF656f"
+   "pool": "0x941dDC62f8699f448e86C798e62520550616503D",
+   "gauge": "0xc0AC924D176Dcf18Ec565cE5fF79a7D774720f0C"
+  },
+  {
+   "pair": "cbXRP/cbBTC",
+   "fee": "0.08%",
+   "chain": "Base",
+   "type": "CL100",
+   "tvl": 296933.08,
+   "aero_apr": 25.54,
+   "fees_apr": 20.86,
+   "price_via": {
+    "token0": "onchain",
+    "token1": "coinbase"
+   },
+   "pool": "0x63E2f44e2AAEfD747FF32bEC73035e7c35090099",
+   "gauge": "0x77Bf070D246c5b2823C9c8059d0E26b88b614c91"
   },
   {
    "pair": "msUSD/USDC",
    "fee": "0.05%",
    "chain": "Base",
    "type": "Basic Stable",
-   "tvl": 291676.51,
-   "aero_apr": 12.67,
+   "tvl": 295602.97,
+   "aero_apr": 12.75,
    "fees_apr": 0.08,
    "price_via": {
     "token0": "onchain",
@@ -1564,43 +1624,13 @@
    "gauge": "0xeb009555fd7aF2C5B841f7Ad9b737f5c4703Cd6A"
   },
   {
-   "pair": "WBTC/USDT",
-   "fee": "0.07%",
-   "chain": "Ethereum",
-   "type": "CL10",
-   "tvl": 289888.37,
-   "aero_apr": 87.48,
-   "fees_apr": 57.21,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x941dDC62f8699f448e86C798e62520550616503D",
-   "gauge": "0xc0AC924D176Dcf18Ec565cE5fF79a7D774720f0C"
-  },
-  {
-   "pair": "msETH/WETH",
-   "fee": "0.05%",
-   "chain": "OP Mainnet",
-   "type": "Basic Stable",
-   "tvl": 289076.55,
-   "aero_apr": 16.04,
-   "fees_apr": 0.63,
-   "price_via": {
-    "token0": "onchain",
-    "token1": "coinbase"
-   },
-   "pool": "0xB02cCECebBC7415F8A557112a51e42a22f0c4B33",
-   "gauge": "0x77eaf4905d8AFCa133529Ed95A933Fc37755Fe21"
-  },
-  {
    "pair": "USDC/TTWOc",
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 288948.91,
-   "aero_apr": 249.43,
-   "fees_apr": 123.77,
+   "tvl": 294372.01,
+   "aero_apr": 249.79,
+   "fees_apr": 119.79,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -1613,9 +1643,9 @@
    "fee": "0.03%",
    "chain": "Base",
    "type": "CL50",
-   "tvl": 286826.35,
-   "aero_apr": 103.06,
-   "fees_apr": 7.49,
+   "tvl": 292403.03,
+   "aero_apr": 97.33,
+   "fees_apr": 7.51,
    "price_via": {
     "token0": "onchain",
     "token1": "coinbase"
@@ -1624,28 +1654,28 @@
    "gauge": "0x58c012eC3Dd4d44aF2415A111EFfF69f879fe0F6"
   },
   {
-   "pair": "USDC/AAPLc",
+   "pair": "msETH/WETH",
    "fee": "0.05%",
-   "chain": "Base",
-   "type": "CL10",
-   "tvl": 286514.54,
-   "aero_apr": 362.25,
-   "fees_apr": 252.53,
+   "chain": "OP Mainnet",
+   "type": "Basic Stable",
+   "tvl": 288426.8,
+   "aero_apr": 14.6,
+   "fees_apr": 0.64,
    "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
+    "token0": "onchain",
+    "token1": "coinbase"
    },
-   "pool": "0xF5FCB9CDAFcE67d50AfEf298F88E709d2B946BA6",
-   "gauge": "0xe7977774210874FC95e2975b799906Cc3Bbfa399"
+   "pool": "0xB02cCECebBC7415F8A557112a51e42a22f0c4B33",
+   "gauge": "0x77eaf4905d8AFCa133529Ed95A933Fc37755Fe21"
   },
   {
    "pair": "ICP/WETH",
-   "fee": "0.06%",
+   "fee": "0.04%",
    "chain": "Base",
    "type": "CL50",
-   "tvl": 285183.99,
-   "aero_apr": 26.17,
-   "fees_apr": 21.32,
+   "tvl": 285631.23,
+   "aero_apr": 26.98,
+   "fees_apr": 21.7,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -1654,28 +1684,28 @@
    "gauge": "0x47B47A61eD91BFbb998AaFE0E4735b5B2736551c"
   },
   {
-   "pair": "cbXRP/cbBTC",
-   "fee": "0.08%",
+   "pair": "USDC/ORCLc",
+   "fee": "0.05%",
    "chain": "Base",
-   "type": "CL100",
-   "tvl": 281218.52,
-   "aero_apr": 26.44,
-   "fees_apr": 21.22,
+   "type": "CL10",
+   "tvl": 282888.6,
+   "aero_apr": 337.54,
+   "fees_apr": 210.04,
    "price_via": {
-    "token0": "onchain",
-    "token1": "coinbase"
+    "token0": "coinbase",
+    "token1": "onchain"
    },
-   "pool": "0x63E2f44e2AAEfD747FF32bEC73035e7c35090099",
-   "gauge": "0x77Bf070D246c5b2823C9c8059d0E26b88b614c91"
+   "pool": "0x62B5452E80E50B047dcF6dd3Fb6a1D266C678eB5",
+   "gauge": "0x1b3bFf5f1dA1Fdcf770D4b205F7aA883f59c3eA8"
   },
   {
    "pair": "XAUt/USDT",
    "fee": "0.05%",
    "chain": "Ethereum",
    "type": "CL10",
-   "tvl": 280408.77,
-   "aero_apr": 94.0,
-   "fees_apr": 26.88,
+   "tvl": 278924.15,
+   "aero_apr": 96.41,
+   "fees_apr": 27.35,
    "price_via": {
     "token0": "onchain",
     "token1": "coinbase"
@@ -1684,43 +1714,13 @@
    "gauge": "0xC8fF04236AF736e3D538230b98E2D9cD9be111e7"
   },
   {
-   "pair": "WETH/ZRO",
-   "fee": "0.11%",
-   "chain": "Base",
-   "type": "CL100",
-   "tvl": 279709.95,
-   "aero_apr": 252.53,
-   "fees_apr": 190.85,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x0f21A72A02DC78217c2987826D061500AECF7707",
-   "gauge": "0xB3b8d636D59B71EAb86CD36AB4C94c1C2dfbCE70"
-  },
-  {
-   "pair": "BIFI/WETH",
-   "fee": "0.3%",
-   "chain": "Ethereum",
-   "type": "CL50",
-   "tvl": 278975.29,
-   "aero_apr": 0.0,
-   "fees_apr": 1.11,
-   "price_via": {
-    "token0": "spot_consensus",
-    "token1": "coinbase"
-   },
-   "pool": "0xff35aa95669b5668AC6727FdcFc0D5582cdd78D1",
-   "gauge": "0x0eE89BDfd62e3a5325416FB93C0F1601474a5b04"
-  },
-  {
    "pair": "USDC/eUSD",
    "fee": "0.05%",
    "chain": "Ethereum",
    "type": "CL10",
-   "tvl": 275518.73,
-   "aero_apr": 6.93,
-   "fees_apr": 2.69,
+   "tvl": 275514.53,
+   "aero_apr": 25.98,
+   "fees_apr": 3.31,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -1729,13 +1729,28 @@
    "gauge": "0x71c42E5422FA01bC0B0e5711874e9A3e116a7DD2"
   },
   {
+   "pair": "BIFI/WETH",
+   "fee": "0.3%",
+   "chain": "Ethereum",
+   "type": "CL50",
+   "tvl": 275313.49,
+   "aero_apr": 0.01,
+   "fees_apr": 1.53,
+   "price_via": {
+    "token0": "spot_consensus",
+    "token1": "coinbase"
+   },
+   "pool": "0xff35aa95669b5668AC6727FdcFc0D5582cdd78D1",
+   "gauge": "0x0eE89BDfd62e3a5325416FB93C0F1601474a5b04"
+  },
+  {
    "pair": "WETH/MET",
    "fee": "0.3%",
    "chain": "Base",
    "type": "Basic Volatile",
-   "tvl": 273144.88,
+   "tvl": 274798.2,
    "aero_apr": 0.0,
-   "fees_apr": 1.02,
+   "fees_apr": 1.03,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -1748,9 +1763,9 @@
    "fee": "1%",
    "chain": "Base",
    "type": "Basic Volatile",
-   "tvl": 271976.4,
+   "tvl": 272206.57,
    "aero_apr": 0.0,
-   "fees_apr": 1.18,
+   "fees_apr": 1.17,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -1759,28 +1774,43 @@
    "gauge": null
   },
   {
-   "pair": "USDC/ORCLc",
-   "fee": "0.05%",
-   "chain": "Base",
-   "type": "CL10",
-   "tvl": 260907.0,
-   "aero_apr": 358.72,
-   "fees_apr": 228.89,
+   "pair": "UNI/WETH",
+   "fee": "0.25%",
+   "chain": "Ethereum",
+   "type": "CL100",
+   "tvl": 266890.88,
+   "aero_apr": 363.16,
+   "fees_apr": 164.16,
    "price_via": {
     "token0": "coinbase",
-    "token1": "onchain"
+    "token1": "coinbase"
    },
-   "pool": "0x62B5452E80E50B047dcF6dd3Fb6a1D266C678eB5",
-   "gauge": "0x1b3bFf5f1dA1Fdcf770D4b205F7aA883f59c3eA8"
+   "pool": "0x1281c215BD70BEf88430d2000DA193CAb5e7f87a",
+   "gauge": "0x7dA20b44FF9D1f2678682BcE143756880dE1fc18"
+  },
+  {
+   "pair": "WETH/ZRO",
+   "fee": "0.11%",
+   "chain": "Base",
+   "type": "CL100",
+   "tvl": 266624.33,
+   "aero_apr": 270.28,
+   "fees_apr": 201.51,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x0f21A72A02DC78217c2987826D061500AECF7707",
+   "gauge": "0xB3b8d636D59B71EAb86CD36AB4C94c1C2dfbCE70"
   },
   {
    "pair": "MSTRc/cbBTC",
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 257104.46,
-   "aero_apr": 446.48,
-   "fees_apr": 326.89,
+   "tvl": 258067.73,
+   "aero_apr": 453.96,
+   "fees_apr": 333.79,
    "price_via": {
     "token0": "onchain",
     "token1": "coinbase"
@@ -1789,28 +1819,13 @@
    "gauge": "0x79fc4cbD860e3528f092Bd7d9261e0Cd141a4803"
   },
   {
-   "pair": "USDC/alUSD",
-   "fee": "0.05%",
-   "chain": "OP Mainnet",
-   "type": "Basic Stable",
-   "tvl": 256411.84,
-   "aero_apr": 14.29,
-   "fees_apr": 1.63,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0x891622f02575A3Ec011ffcB415ea37eBb956A7E5",
-   "gauge": "0xb5D3019da1C447fEB1Fbe765AC914bdF3be063Fc"
-  },
-  {
    "pair": "USDC/HIMSc",
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 253643.4,
-   "aero_apr": 285.88,
-   "fees_apr": 133.0,
+   "tvl": 257890.6,
+   "aero_apr": 286.86,
+   "fees_apr": 132.67,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -1819,11 +1834,41 @@
    "gauge": "0x9487B81c6728B99D4E3cbd9afD4D6415c710f657"
   },
   {
+   "pair": "USDC/alUSD",
+   "fee": "0.05%",
+   "chain": "OP Mainnet",
+   "type": "Basic Stable",
+   "tvl": 256369.07,
+   "aero_apr": 14.59,
+   "fees_apr": 1.65,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0x891622f02575A3Ec011ffcB415ea37eBb956A7E5",
+   "gauge": "0xb5D3019da1C447fEB1Fbe765AC914bdF3be063Fc"
+  },
+  {
+   "pair": "SOL/USDC",
+   "fee": "0.02%",
+   "chain": "Base",
+   "type": "CL10",
+   "tvl": 249871.2,
+   "aero_apr": 138.96,
+   "fees_apr": 107.06,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x868Eed6BAD4bD368cd053b766F84CC727697589A",
+   "gauge": "0x9f4594cc94c373141242FA2cA199C5f78E1662E5"
+  },
+  {
    "pair": "USDC/TITN",
    "fee": "0.03%",
    "chain": "Base",
    "type": "CL1",
-   "tvl": 249756.62,
+   "tvl": 249785.67,
    "aero_apr": 0.0,
    "fees_apr": 0.15,
    "price_via": {
@@ -1834,27 +1879,27 @@
    "gauge": null
   },
   {
-   "pair": "SOL/USDC",
-   "fee": "0.03%",
+   "pair": "USDC/HOODc",
+   "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 249397.3,
-   "aero_apr": 136.46,
-   "fees_apr": 104.47,
+   "tvl": 248088.73,
+   "aero_apr": 313.94,
+   "fees_apr": 184.18,
    "price_via": {
     "token0": "coinbase",
-    "token1": "coinbase"
+    "token1": "onchain"
    },
-   "pool": "0x868Eed6BAD4bD368cd053b766F84CC727697589A",
-   "gauge": "0x9f4594cc94c373141242FA2cA199C5f78E1662E5"
+   "pool": "0x25B45fF27bd03dAfa0C0bf458762FFD0911fA9de",
+   "gauge": "0xC544fA46cA59C847cD0Cb890B887234cD0eCCF02"
   },
   {
    "pair": "alETH/WETH",
    "fee": "0.05%",
    "chain": "OP Mainnet",
    "type": "Basic Stable",
-   "tvl": 248598.85,
-   "aero_apr": 9.37,
+   "tvl": 248012.26,
+   "aero_apr": 9.18,
    "fees_apr": 0.53,
    "price_via": {
     "token0": "onchain",
@@ -1864,28 +1909,13 @@
    "gauge": "0x988511ea49A3Cc7e0D6eF36f500b0f72f6A30df7"
   },
   {
-   "pair": "WBTC/WETH",
-   "fee": "0.02%",
-   "chain": "Arbitrum",
-   "type": "CL10",
-   "tvl": 243591.9,
-   "aero_apr": 193.35,
-   "fees_apr": 164.76,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x6938F149a2B1CA7F4737109Ab7d0DF0C50b69087",
-   "gauge": "0x9EAc666361C4C9989Ab2A865d9320F16cB627094"
-  },
-  {
    "pair": "USDC/NFLXc",
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 242887.29,
-   "aero_apr": 298.5,
-   "fees_apr": 133.24,
+   "tvl": 247382.95,
+   "aero_apr": 299.0,
+   "fees_apr": 133.78,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -1894,103 +1924,28 @@
    "gauge": "0x4B04159458e5dB5F5ff18FC05c9d16da583dA2F5"
   },
   {
-   "pair": "WETH/VVV",
-   "fee": "0.81%",
-   "chain": "Base",
-   "type": "CL200",
-   "tvl": 241004.72,
-   "aero_apr": 354.46,
-   "fees_apr": 346.17,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x9f11C9E86Ef74dD8Bc6b3eEfA9Ff20a96B7f3ffE",
-   "gauge": "0xf79BC641Fa325eCE8499D962B3C412295e711eeC"
-  },
-  {
-   "pair": "HYPE/WETH",
+   "pair": "WBTC/WETH",
    "fee": "0.04%",
-   "chain": "Base",
-   "type": "CL50",
-   "tvl": 240215.17,
-   "aero_apr": 133.29,
-   "fees_apr": 134.06,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x042adAF267E0ddB89cd1b264a16ada127E0285Ce",
-   "gauge": "0x2e82B394AAa198aEF7F689c1B183c66B9A6dDDb4"
-  },
-  {
-   "pair": "USDC/HOODc",
-   "fee": "0.05%",
-   "chain": "Base",
+   "chain": "Arbitrum",
    "type": "CL10",
-   "tvl": 238915.39,
-   "aero_apr": 319.63,
-   "fees_apr": 192.36,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0x25B45fF27bd03dAfa0C0bf458762FFD0911fA9de",
-   "gauge": "0xC544fA46cA59C847cD0Cb890B887234cD0eCCF02"
-  },
-  {
-   "pair": "USDC/WBTC",
-   "fee": "0.05%",
-   "chain": "OP Mainnet",
-   "type": "CL50",
-   "tvl": 236635.12,
-   "aero_apr": 65.48,
-   "fees_apr": 23.14,
+   "tvl": 244054.08,
+   "aero_apr": 194.3,
+   "fees_apr": 166.58,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
    },
-   "pool": "0x1C5B532153bFed5cf7B235C4247C41F2812d2603",
-   "gauge": "0xfFcaf33B0A334D57016D5cCC10191d945f824B6E"
-  },
-  {
-   "pair": "VIRTUAL/WETH",
-   "fee": "0.04%",
-   "chain": "Base",
-   "type": "CL100",
-   "tvl": 234193.91,
-   "aero_apr": 29.76,
-   "fees_apr": 21.07,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x792f465e0434fB1028EA3BfeB05240CB839C4e04",
-   "gauge": "0x9376BBEF9bCB2558C4d9fC2EadAa3cf7356A6941"
-  },
-  {
-   "pair": "USDC/MRNAc",
-   "fee": "0.05%",
-   "chain": "Base",
-   "type": "CL10",
-   "tvl": 233831.03,
-   "aero_apr": 6.55,
-   "fees_apr": 7.96,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0x4ae3780242F43ef63C471Fb8c2E9D30ec5fd5821",
-   "gauge": "0x247FCba46f02214626665CD2729897e198C22986"
+   "pool": "0x6938F149a2B1CA7F4737109Ab7d0DF0C50b69087",
+   "gauge": "0x9EAc666361C4C9989Ab2A865d9320F16cB627094"
   },
   {
    "pair": "CHIP/USDC",
-   "fee": "0.23%",
+   "fee": "0.21%",
    "chain": "Base",
    "type": "CL200",
-   "tvl": 230724.16,
-   "aero_apr": 54.34,
-   "fees_apr": 49.52,
+   "tvl": 242711.73,
+   "aero_apr": 52.66,
+   "fees_apr": 47.26,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -1999,28 +1954,73 @@
    "gauge": "0xAA3B00f22dE3C2a4a2485a9bdCFE56C185B49b88"
   },
   {
-   "pair": "USDC/CRCLc",
-   "fee": "0.05%",
+   "pair": "VIRTUAL/WETH",
+   "fee": "0.04%",
    "chain": "Base",
-   "type": "CL10",
-   "tvl": 228725.85,
-   "aero_apr": 26.5,
-   "fees_apr": 19.86,
+   "type": "CL100",
+   "tvl": 237862.52,
+   "aero_apr": 53.79,
+   "fees_apr": 20.94,
    "price_via": {
     "token0": "coinbase",
-    "token1": "onchain"
+    "token1": "coinbase"
    },
-   "pool": "0x294666AD6a415E8C33Af801225c04079BB4f1133",
-   "gauge": "0x6be1473ef33673673A94aE83ae9E17cE624121bc"
+   "pool": "0x792f465e0434fB1028EA3BfeB05240CB839C4e04",
+   "gauge": "0x9376BBEF9bCB2558C4d9fC2EadAa3cf7356A6941"
+  },
+  {
+   "pair": "HYPE/WETH",
+   "fee": "0.04%",
+   "chain": "Base",
+   "type": "CL50",
+   "tvl": 236784.65,
+   "aero_apr": 157.37,
+   "fees_apr": 137.42,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x042adAF267E0ddB89cd1b264a16ada127E0285Ce",
+   "gauge": "0x2e82B394AAa198aEF7F689c1B183c66B9A6dDDb4"
+  },
+  {
+   "pair": "USDC/WBTC",
+   "fee": "0.04%",
+   "chain": "OP Mainnet",
+   "type": "CL50",
+   "tvl": 236498.06,
+   "aero_apr": 66.84,
+   "fees_apr": 23.89,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x1C5B532153bFed5cf7B235C4247C41F2812d2603",
+   "gauge": "0xfFcaf33B0A334D57016D5cCC10191d945f824B6E"
+  },
+  {
+   "pair": "WETH/USDT",
+   "fee": "0.04%",
+   "chain": "Base",
+   "type": "CL100",
+   "tvl": 236160.26,
+   "aero_apr": 254.36,
+   "fees_apr": 116.37,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x2DBe0E264C7C246e05c6614794899937f264cf7b",
+   "gauge": "0x2f68E89Ad5176d1fcA1b4CAc7265536A539807e7"
   },
   {
    "pair": "WETH/NVDAc",
-   "fee": "0.08%",
+   "fee": "0.06%",
    "chain": "Base",
    "type": "CL50",
-   "tvl": 228092.23,
-   "aero_apr": 481.44,
-   "fees_apr": 350.67,
+   "tvl": 233858.49,
+   "aero_apr": 479.17,
+   "fees_apr": 342.99,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -2029,13 +2029,58 @@
    "gauge": "0x4E054a8542D5B772aB1bDA187F14208274c9867A"
   },
   {
+   "pair": "USDC/MRNAc",
+   "fee": "0.05%",
+   "chain": "Base",
+   "type": "CL10",
+   "tvl": 233481.99,
+   "aero_apr": 6.74,
+   "fees_apr": 8.17,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0x4ae3780242F43ef63C471Fb8c2E9D30ec5fd5821",
+   "gauge": "0x247FCba46f02214626665CD2729897e198C22986"
+  },
+  {
+   "pair": "USDC/DIEM",
+   "fee": "0.53%",
+   "chain": "Base",
+   "type": "CL100",
+   "tvl": 231138.84,
+   "aero_apr": 323.53,
+   "fees_apr": 261.31,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0xf69cD40Bc4c661D0DbAbb3d74b4F2a228aD63270",
+   "gauge": "0x4A870ac2a047909c1aB791F8d7176d33bC2d60eb"
+  },
+  {
+   "pair": "USDC/CRCLc",
+   "fee": "0.05%",
+   "chain": "Base",
+   "type": "CL10",
+   "tvl": 229243.85,
+   "aero_apr": 26.92,
+   "fees_apr": 19.73,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0x294666AD6a415E8C33Af801225c04079BB4f1133",
+   "gauge": "0x6be1473ef33673673A94aE83ae9E17cE624121bc"
+  },
+  {
    "pair": "USDC/MRVLc",
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 227544.32,
-   "aero_apr": 15.77,
-   "fees_apr": 6.26,
+   "tvl": 229065.46,
+   "aero_apr": 15.98,
+   "fees_apr": 6.32,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -2048,9 +2093,9 @@
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 226720.99,
-   "aero_apr": 25.37,
-   "fees_apr": 27.63,
+   "tvl": 226182.65,
+   "aero_apr": 25.91,
+   "fees_apr": 28.35,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -2063,9 +2108,9 @@
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 225217.01,
-   "aero_apr": 22.99,
-   "fees_apr": 23.49,
+   "tvl": 224945.34,
+   "aero_apr": 23.48,
+   "fees_apr": 26.69,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -2078,9 +2123,9 @@
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 224127.59,
-   "aero_apr": 3.18,
-   "fees_apr": 3.73,
+   "tvl": 223925.99,
+   "aero_apr": 3.25,
+   "fees_apr": 3.99,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -2089,28 +2134,13 @@
    "gauge": "0xD358f81289038FA377c479279E9f05b1F3bFfD84"
   },
   {
-   "pair": "USDC/BEc",
-   "fee": "0.05%",
-   "chain": "Base",
-   "type": "CL10",
-   "tvl": 223012.02,
-   "aero_apr": 13.9,
-   "fees_apr": 15.71,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0xDe2BfE5409aD9e825cdB3562A06EDaFb9d753DFc",
-   "gauge": "0xC3957C2a5667653d7fBC631F83dbe00276126453"
-  },
-  {
    "pair": "USDC/MCDc",
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 222391.7,
-   "aero_apr": 3.09,
-   "fees_apr": 3.69,
+   "tvl": 222173.69,
+   "aero_apr": 3.16,
+   "fees_apr": 3.71,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -2119,13 +2149,28 @@
    "gauge": "0x9Da5EFa4009640612E8d71262c0ce7f08de42cc1"
   },
   {
+   "pair": "USDC/BEc",
+   "fee": "0.05%",
+   "chain": "Base",
+   "type": "CL10",
+   "tvl": 221934.99,
+   "aero_apr": 14.37,
+   "fees_apr": 16.47,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0xDe2BfE5409aD9e825cdB3562A06EDaFb9d753DFc",
+   "gauge": "0xC3957C2a5667653d7fBC631F83dbe00276126453"
+  },
+  {
    "pair": "USDC/LITEc",
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 220270.68,
-   "aero_apr": 0.31,
-   "fees_apr": 0.33,
+   "tvl": 220563.63,
+   "aero_apr": 0.35,
+   "fees_apr": 0.35,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -2134,11 +2179,26 @@
    "gauge": "0x8aF3617C13af830F7715736D3E152a6F7af58744"
   },
   {
+   "pair": "WETH/msETH",
+   "fee": "0.03%",
+   "chain": "Base",
+   "type": "CL50",
+   "tvl": 218010.72,
+   "aero_apr": 101.54,
+   "fees_apr": 9.92,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "spot_consensus"
+   },
+   "pool": "0x34b6D0C67db6ddEb231e6FeE78558B89157C5e7A",
+   "gauge": "0x165781eeAeff7658076F0b73A0C44a4D111b3534"
+  },
+  {
    "pair": "USDC/KOc",
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 216556.21,
+   "tvl": 216921.34,
    "aero_apr": 0.29,
    "fees_apr": 0.37,
    "price_via": {
@@ -2149,56 +2209,11 @@
    "gauge": "0xf89bB273057c0AC074dE26C346d2d2c5B85a587E"
   },
   {
-   "pair": "WETH/msETH",
-   "fee": "0.04%",
-   "chain": "Base",
-   "type": "CL50",
-   "tvl": 215389.25,
-   "aero_apr": 98.81,
-   "fees_apr": 9.79,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "spot_consensus"
-   },
-   "pool": "0x34b6D0C67db6ddEb231e6FeE78558B89157C5e7A",
-   "gauge": "0x165781eeAeff7658076F0b73A0C44a4D111b3534"
-  },
-  {
-   "pair": "USDC/INJ",
-   "fee": "0.3%",
-   "chain": "Base",
-   "type": "CL50",
-   "tvl": 213105.59,
-   "aero_apr": 9.64,
-   "fees_apr": 73.08,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x4AaA3B7e83d3A85237e7E32EBa7e723F59e83F88",
-   "gauge": "0x93964F48bD4F30605eEa383D5a3C53B34354b44E"
-  },
-  {
-   "pair": "USDC/WDCc",
-   "fee": "0.05%",
-   "chain": "Base",
-   "type": "CL10",
-   "tvl": 213000.43,
-   "aero_apr": 0.03,
-   "fees_apr": 0.1,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0x8468bFD8A3c5bB04C44dabF3329D7902F340B12b",
-   "gauge": "0x45d1Fd3790A4bCC11413b3B2e4eF849748aceA6D"
-  },
-  {
    "pair": "USDC/rANT",
    "fee": "0.3%",
    "chain": "Arbitrum",
    "type": "Basic Volatile",
-   "tvl": 212846.46,
+   "tvl": 216839.7,
    "aero_apr": 0.0,
    "fees_apr": 0.0,
    "price_via": {
@@ -2209,13 +2224,43 @@
    "gauge": null
   },
   {
+   "pair": "PONS/USDG",
+   "fee": "0.15%",
+   "chain": "Robinhood",
+   "type": "CL100",
+   "tvl": 214956.18,
+   "aero_apr": 894.76,
+   "fees_apr": 621.6,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0xD75790f3a3F639FEdB7406DF6dABB5bb8605949b",
+   "gauge": "0x750A4e760873C863dAF22890b8dB55f4c71F1114"
+  },
+  {
+   "pair": "USDC/INJ",
+   "fee": "0.3%",
+   "chain": "Base",
+   "type": "CL50",
+   "tvl": 214953.17,
+   "aero_apr": 9.75,
+   "fees_apr": 73.39,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x4AaA3B7e83d3A85237e7E32EBa7e723F59e83F88",
+   "gauge": "0x93964F48bD4F30605eEa383D5a3C53B34354b44E"
+  },
+  {
    "pair": "USDC/AAOIc",
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 212235.38,
+   "tvl": 214257.62,
    "aero_apr": 0.24,
-   "fees_apr": 0.19,
+   "fees_apr": 0.2,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -2228,7 +2273,7 @@
    "fee": "0.3%",
    "chain": "Base",
    "type": "CL50",
-   "tvl": 212073.61,
+   "tvl": 211865.28,
    "aero_apr": 0.0,
    "fees_apr": 0.0,
    "price_via": {
@@ -2243,7 +2288,7 @@
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 211275.03,
+   "tvl": 211311.5,
    "aero_apr": 0.05,
    "fees_apr": 0.04,
    "price_via": {
@@ -2254,11 +2299,26 @@
    "gauge": "0xD547a23Dc96e07796F3AA49fFA29e6b711500f97"
   },
   {
+   "pair": "USDC/WDCc",
+   "fee": "0.05%",
+   "chain": "Base",
+   "type": "CL10",
+   "tvl": 210614.45,
+   "aero_apr": 0.04,
+   "fees_apr": 0.1,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0x8468bFD8A3c5bB04C44dabF3329D7902F340B12b",
+   "gauge": "0x45d1Fd3790A4bCC11413b3B2e4eF849748aceA6D"
+  },
+  {
    "pair": "USDC/SNOWc",
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 210785.11,
+   "tvl": 210574.62,
    "aero_apr": 0.0,
    "fees_apr": 0.0,
    "price_via": {
@@ -2273,7 +2333,7 @@
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 210714.14,
+   "tvl": 210563.01,
    "aero_apr": 0.0,
    "fees_apr": 0.11,
    "price_via": {
@@ -2288,7 +2348,7 @@
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 210342.31,
+   "tvl": 210494.75,
    "aero_apr": 0.0,
    "fees_apr": 0.0,
    "price_via": {
@@ -2303,7 +2363,7 @@
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 209604.04,
+   "tvl": 210360.98,
    "aero_apr": 0.0,
    "fees_apr": 0.0,
    "price_via": {
@@ -2314,26 +2374,11 @@
    "gauge": "0x6921fF45e27B4a082825261be0e131005f788431"
   },
   {
-   "pair": "WETH/USDT",
-   "fee": "0.05%",
-   "chain": "Base",
-   "type": "CL100",
-   "tvl": 209023.83,
-   "aero_apr": 281.68,
-   "fees_apr": 129.72,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x2DBe0E264C7C246e05c6614794899937f264cf7b",
-   "gauge": "0x2f68E89Ad5176d1fcA1b4CAc7265536A539807e7"
-  },
-  {
    "pair": "USDC/GMEc",
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 207861.19,
+   "tvl": 210274.13,
    "aero_apr": 0.0,
    "fees_apr": 0.03,
    "price_via": {
@@ -2344,13 +2389,28 @@
    "gauge": "0x9EF261bC660B1C4355F024E6fa99911386622A0B"
   },
   {
+   "pair": "USDC/CRWVc",
+   "fee": "0.05%",
+   "chain": "Base",
+   "type": "CL10",
+   "tvl": 210268.24,
+   "aero_apr": 0.0,
+   "fees_apr": 0.05,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0x4D942B4239e0894E5a80ca2b3944e3467F4Ee464",
+   "gauge": "0x60CEfD923FDC3274328DBeb959e271D7ef5fB279"
+  },
+  {
    "pair": "RECALL/USDC",
-   "fee": "0.29%",
+   "fee": "0.24%",
    "chain": "Base",
    "type": "CL200",
-   "tvl": 206642.01,
-   "aero_apr": 6.82,
-   "fees_apr": 15.64,
+   "tvl": 207692.5,
+   "aero_apr": 6.93,
+   "fees_apr": 15.67,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -2359,28 +2419,13 @@
    "gauge": "0x41a2e79BEBa348f5C779B8b905b4b107c031f09F"
   },
   {
-   "pair": "SOL/WETH",
-   "fee": "0.03%",
-   "chain": "Base",
-   "type": "CL10",
-   "tvl": 205428.84,
-   "aero_apr": 82.99,
-   "fees_apr": 57.07,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0xf6C259eB2aC81E4269Eb6159e921faebCaF0F4f0",
-   "gauge": "0xE028AB34C8c534f6Efa073d9D470Bf1bee0C74aB"
-  },
-  {
    "pair": "USDC/msUSD",
    "fee": "0.05%",
    "chain": "OP Mainnet",
    "type": "Basic Stable",
-   "tvl": 204203.5,
-   "aero_apr": 24.33,
-   "fees_apr": 0.97,
+   "tvl": 203634.27,
+   "aero_apr": 22.8,
+   "fees_apr": 0.98,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -2389,19 +2434,19 @@
    "gauge": "0xfF7bA47015C308e793a5521Fba385C103Ba3aD7E"
   },
   {
-   "pair": "WETH/LINK",
-   "fee": "0.22%",
+   "pair": "SOL/WETH",
+   "fee": "0.02%",
    "chain": "Base",
-   "type": "CL100",
-   "tvl": 203051.16,
-   "aero_apr": 22.11,
-   "fees_apr": 18.42,
+   "type": "CL10",
+   "tvl": 201542.22,
+   "aero_apr": 86.3,
+   "fees_apr": 58.96,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
    },
-   "pool": "0x0Ae5f0a9D1B7824d340c56070Dc3a329E4A75a75",
-   "gauge": "0xa72E6401Db1312E406e73fB6084A14C6005FC349"
+   "pool": "0xf6C259eB2aC81E4269Eb6159e921faebCaF0F4f0",
+   "gauge": "0xE028AB34C8c534f6Efa073d9D470Bf1bee0C74aB"
   },
   {
    "pair": "USDC/deJAAA",
@@ -2419,13 +2464,28 @@
    "gauge": "0xF132E0cEe70D9AE65cfE5F44E9AE1130C1Eb95af"
   },
   {
+   "pair": "WETH/LINK",
+   "fee": "0.22%",
+   "chain": "Base",
+   "type": "CL100",
+   "tvl": 195526.2,
+   "aero_apr": 21.37,
+   "fees_apr": 18.95,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x0Ae5f0a9D1B7824d340c56070Dc3a329E4A75a75",
+   "gauge": "0xa72E6401Db1312E406e73fB6084A14C6005FC349"
+  },
+  {
    "pair": "jEUR/EURC",
    "fee": "0.05%",
    "chain": "Base",
    "type": "Basic Stable",
-   "tvl": 199009.04,
-   "aero_apr": 2.38,
-   "fees_apr": 0.52,
+   "tvl": 194749.76,
+   "aero_apr": 2.43,
+   "fees_apr": 0.61,
    "price_via": {
     "token0": "onchain",
     "token1": "coinbase"
@@ -2434,43 +2494,13 @@
    "gauge": "0x60AF91007B1A7eA248Bcc059eC726a22499a42Eb"
   },
   {
-   "pair": "PONS/USDG",
-   "fee": "0.15%",
-   "chain": "Robinhood",
-   "type": "CL100",
-   "tvl": 198739.42,
-   "aero_apr": 948.57,
-   "fees_apr": 665.9,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0xD75790f3a3F639FEdB7406DF6dABB5bb8605949b",
-   "gauge": "0x750A4e760873C863dAF22890b8dB55f4c71F1114"
-  },
-  {
-   "pair": "UNI/WETH",
-   "fee": "0.26%",
-   "chain": "Ethereum",
-   "type": "CL100",
-   "tvl": 193244.73,
-   "aero_apr": 498.15,
-   "fees_apr": 218.27,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x1281c215BD70BEf88430d2000DA193CAb5e7f87a",
-   "gauge": "0x7dA20b44FF9D1f2678682BcE143756880dE1fc18"
-  },
-  {
    "pair": "WETH/WOO",
    "fee": "0.32%",
    "chain": "Base",
    "type": "CL50",
-   "tvl": 192297.59,
-   "aero_apr": 0.65,
-   "fees_apr": 3.54,
+   "tvl": 192578.16,
+   "aero_apr": 0.71,
+   "fees_apr": 3.75,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -2480,12 +2510,12 @@
   },
   {
    "pair": "USD\u20ae0/kBTC",
-   "fee": "0.08%",
+   "fee": "0.09%",
    "chain": "Ink",
    "type": "CL50",
-   "tvl": 189326.7,
-   "aero_apr": 17.45,
-   "fees_apr": 20.31,
+   "tvl": 190093.88,
+   "aero_apr": 17.73,
+   "fees_apr": 20.61,
    "price_via": {
     "token0": "onchain",
     "token1": "onchain"
@@ -2494,28 +2524,13 @@
    "gauge": "0xB26b4c3d774294770c7A5D137bc27f72a95b5DE6"
   },
   {
-   "pair": "jEUR/USDC",
-   "fee": "0.05%",
-   "chain": "Base",
-   "type": "CL50",
-   "tvl": 187864.84,
-   "aero_apr": 1.36,
-   "fees_apr": 9.19,
-   "price_via": {
-    "token0": "onchain",
-    "token1": "coinbase"
-   },
-   "pool": "0x9a8F6327Dd5a9fC87eE9be06cf7Fd2e069efB62b",
-   "gauge": "0x38caF3a1Bf66882771d1A652CBE983049Cf5Fb65"
-  },
-  {
    "pair": "XSGD/WETH",
-   "fee": "0.09%",
+   "fee": "0.04%",
    "chain": "Base",
    "type": "CL100",
-   "tvl": 186545.97,
-   "aero_apr": 0.97,
-   "fees_apr": 13.57,
+   "tvl": 186104.09,
+   "aero_apr": 0.99,
+   "fees_apr": 14.11,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -2524,13 +2539,28 @@
    "gauge": "0x485AEb8df4A349D80a7bC961722d858BDDBD0398"
   },
   {
+   "pair": "jEUR/USDC",
+   "fee": "0.05%",
+   "chain": "Base",
+   "type": "CL50",
+   "tvl": 182396.27,
+   "aero_apr": 1.49,
+   "fees_apr": 9.82,
+   "price_via": {
+    "token0": "onchain",
+    "token1": "coinbase"
+   },
+   "pool": "0x9a8F6327Dd5a9fC87eE9be06cf7Fd2e069efB62b",
+   "gauge": "0x38caF3a1Bf66882771d1A652CBE983049Cf5Fb65"
+  },
+  {
    "pair": "USDC/MAI",
    "fee": "0.3%",
    "chain": "Base",
    "type": "Basic Stable",
    "tvl": 180469.84,
    "aero_apr": 0.0,
-   "fees_apr": 0.1,
+   "fees_apr": 0.09,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -2540,12 +2570,12 @@
   },
   {
    "pair": "CHZ/USDC",
-   "fee": "0.27%",
+   "fee": "0.25%",
    "chain": "Base",
    "type": "CL50",
-   "tvl": 172805.75,
-   "aero_apr": 12.52,
-   "fees_apr": 12.37,
+   "tvl": 173375.41,
+   "aero_apr": 14.82,
+   "fees_apr": 16.68,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -2554,28 +2584,28 @@
    "gauge": "0x1b4ACa92f7df7370f2EDe1bF6575e54428f82Fd3"
   },
   {
-   "pair": "USDC/DIEM",
-   "fee": "0.56%",
+   "pair": "USDC/TOWER",
+   "fee": "0.25%",
    "chain": "Base",
-   "type": "CL100",
-   "tvl": 168973.2,
-   "aero_apr": 438.66,
-   "fees_apr": 359.21,
+   "type": "CL50",
+   "tvl": 166609.92,
+   "aero_apr": 0.0,
+   "fees_apr": 0.33,
    "price_via": {
     "token0": "coinbase",
-    "token1": "coinbase"
+    "token1": "onchain"
    },
-   "pool": "0xf69cD40Bc4c661D0DbAbb3d74b4F2a228aD63270",
-   "gauge": "0x4A870ac2a047909c1aB791F8d7176d33bC2d60eb"
+   "pool": "0x8b0DE5c749d52B467387CBBD0192b3c64B0dfcA9",
+   "gauge": null
   },
   {
    "pair": "VCHF/USDC",
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 166127.64,
+   "tvl": 166014.32,
    "aero_apr": 0.0,
-   "fees_apr": 0.43,
+   "fees_apr": 0.44,
    "price_via": {
     "token0": "onchain",
     "token1": "coinbase"
@@ -2588,9 +2618,9 @@
    "fee": "<0.01%",
    "chain": "Arc",
    "type": "CL50",
-   "tvl": 164996.36,
-   "aero_apr": 14.21,
-   "fees_apr": 3.38,
+   "tvl": 165622.86,
+   "aero_apr": 14.45,
+   "fees_apr": 3.54,
    "price_via": {
     "token0": "onchain",
     "token1": "coinbase"
@@ -2599,28 +2629,13 @@
    "gauge": "0xE8333B5407222A7b3a1255402B83f89fEc8722f3"
   },
   {
-   "pair": "USDC/TOWER",
-   "fee": "0.25%",
-   "chain": "Base",
-   "type": "CL50",
-   "tvl": 163805.52,
-   "aero_apr": 0.0,
-   "fees_apr": 0.33,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0x8b0DE5c749d52B467387CBBD0192b3c64B0dfcA9",
-   "gauge": null
-  },
-  {
    "pair": "USDC/KNTQ",
-   "fee": "0.44%",
+   "fee": "0.42%",
    "chain": "Elysium",
    "type": "CL200",
-   "tvl": 162531.78,
-   "aero_apr": 95.53,
-   "fees_apr": 551.29,
+   "tvl": 164489.32,
+   "aero_apr": 95.04,
+   "fees_apr": 556.57,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -2633,9 +2648,9 @@
    "fee": "0.21%",
    "chain": "Ethereum",
    "type": "CL50",
-   "tvl": 160944.09,
-   "aero_apr": 135.06,
-   "fees_apr": 113.02,
+   "tvl": 160862.93,
+   "aero_apr": 136.05,
+   "fees_apr": 115.93,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -2645,12 +2660,12 @@
   },
   {
    "pair": "USD\u20ae0/WETH",
-   "fee": "0.16%",
+   "fee": "0.17%",
    "chain": "Ink",
    "type": "CL100",
-   "tvl": 158704.77,
-   "aero_apr": 188.04,
-   "fees_apr": 96.87,
+   "tvl": 160048.41,
+   "aero_apr": 190.24,
+   "fees_apr": 98.32,
    "price_via": {
     "token0": "onchain",
     "token1": "coinbase"
@@ -2659,26 +2674,11 @@
    "gauge": "0x32132364cf59419fb50683d58B3A0d8456A0BB58"
   },
   {
-   "pair": "LINK/WETH",
-   "fee": "0.23%",
-   "chain": "Ethereum",
-   "type": "CL10",
-   "tvl": 155275.91,
-   "aero_apr": 347.69,
-   "fees_apr": 72.68,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0xc7b83692A7F0591c07A7Eb67ba0724723D9C4f30",
-   "gauge": "0x2C56Bc4ea8035B5dddF8A41fFBF5f5cD0A2f7A6C"
-  },
-  {
    "pair": "cirBTC/USDC",
-   "fee": "0.04%",
+   "fee": "0.06%",
    "chain": "Arc",
    "type": "CL50",
-   "tvl": 155215.37,
+   "tvl": 154628.22,
    "aero_apr": 0.0,
    "fees_apr": 0.0,
    "price_via": {
@@ -2693,9 +2693,9 @@
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 152595.92,
-   "aero_apr": 2.54,
-   "fees_apr": 2.63,
+   "tvl": 152581.22,
+   "aero_apr": 2.6,
+   "fees_apr": 2.69,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -2708,9 +2708,9 @@
    "fee": "0.3%",
    "chain": "Base",
    "type": "Basic Volatile",
-   "tvl": 150886.98,
-   "aero_apr": 2.41,
-   "fees_apr": 2.76,
+   "tvl": 152086.8,
+   "aero_apr": 2.44,
+   "fees_apr": 2.89,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -2723,9 +2723,9 @@
    "fee": "0.27%",
    "chain": "Ethereum",
    "type": "CL50",
-   "tvl": 147785.53,
-   "aero_apr": 16.8,
-   "fees_apr": 18.11,
+   "tvl": 148281.87,
+   "aero_apr": 17.09,
+   "fees_apr": 18.1,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -2738,9 +2738,9 @@
    "fee": "0.3%",
    "chain": "Base",
    "type": "Basic Volatile",
-   "tvl": 145162.58,
+   "tvl": 145076.9,
    "aero_apr": 0.0,
-   "fees_apr": 4.02,
+   "fees_apr": 4.13,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -2753,8 +2753,8 @@
    "fee": "1%",
    "chain": "Base",
    "type": "Basic Volatile",
-   "tvl": 143298.5,
-   "aero_apr": 2.43,
+   "tvl": 144244.84,
+   "aero_apr": 2.47,
    "fees_apr": 2.26,
    "price_via": {
     "token0": "coinbase",
@@ -2768,9 +2768,9 @@
    "fee": "0.01%",
    "chain": "Base",
    "type": "CL1",
-   "tvl": 140364.77,
+   "tvl": 141653.98,
    "aero_apr": 0.0,
-   "fees_apr": 3.3,
+   "fees_apr": 3.4,
    "price_via": {
     "token0": "onchain",
     "token1": "coinbase"
@@ -2783,9 +2783,9 @@
    "fee": "0.32%",
    "chain": "Base",
    "type": "CL50",
-   "tvl": 139951.98,
-   "aero_apr": 28.06,
-   "fees_apr": 20.66,
+   "tvl": 140229.05,
+   "aero_apr": 25.55,
+   "fees_apr": 20.82,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -2794,28 +2794,28 @@
    "gauge": "0x1352099cA120E354f28D6cEF63fa55B5A56CfC27"
   },
   {
-   "pair": "RSGP/USDC",
-   "fee": "1%",
-   "chain": "Base",
-   "type": "CL100",
-   "tvl": 136106.61,
-   "aero_apr": 135.73,
-   "fees_apr": 117.95,
+   "pair": "LINK/WETH",
+   "fee": "0.23%",
+   "chain": "Ethereum",
+   "type": "CL10",
+   "tvl": 135202.79,
+   "aero_apr": 407.4,
+   "fees_apr": 81.21,
    "price_via": {
-    "token0": "onchain",
+    "token0": "coinbase",
     "token1": "coinbase"
    },
-   "pool": "0x8E859b6cf564C4ac2b848693C85C496E81DBf6C8",
-   "gauge": "0x77E3E1b150D4509aADE60b73C48f77CAb00272B1"
+   "pool": "0xc7b83692A7F0591c07A7Eb67ba0724723D9C4f30",
+   "gauge": "0x2C56Bc4ea8035B5dddF8A41fFBF5f5cD0A2f7A6C"
   },
   {
    "pair": "WETH/TLOS",
    "fee": "1%",
    "chain": "Base",
    "type": "Basic Volatile",
-   "tvl": 133943.91,
-   "aero_apr": 28.05,
-   "fees_apr": 5.72,
+   "tvl": 133430.46,
+   "aero_apr": 29.07,
+   "fees_apr": 5.71,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -2828,7 +2828,7 @@
    "fee": "1%",
    "chain": "Base",
    "type": "CL100",
-   "tvl": 128088.35,
+   "tvl": 128097.7,
    "aero_apr": 0.0,
    "fees_apr": 0.0,
    "price_via": {
@@ -2843,9 +2843,9 @@
    "fee": "0.75%",
    "chain": "Base",
    "type": "CL50",
-   "tvl": 126336.89,
-   "aero_apr": 26.14,
-   "fees_apr": 29.13,
+   "tvl": 126186.88,
+   "aero_apr": 26.71,
+   "fees_apr": 29.11,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -2858,9 +2858,9 @@
    "fee": "0.3%",
    "chain": "Base",
    "type": "CL200",
-   "tvl": 125519.98,
-   "aero_apr": 69.45,
-   "fees_apr": 53.14,
+   "tvl": 125342.57,
+   "aero_apr": 13.01,
+   "fees_apr": 53.08,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -2873,9 +2873,9 @@
    "fee": "0.77%",
    "chain": "Base",
    "type": "CL200",
-   "tvl": 123562.87,
-   "aero_apr": 3.18,
-   "fees_apr": 11.88,
+   "tvl": 123458.32,
+   "aero_apr": 5.0,
+   "fees_apr": 11.78,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -2888,9 +2888,9 @@
    "fee": "0.31%",
    "chain": "Ethereum",
    "type": "CL50",
-   "tvl": 121588.56,
-   "aero_apr": 252.49,
-   "fees_apr": 216.13,
+   "tvl": 121576.08,
+   "aero_apr": 248.09,
+   "fees_apr": 220.59,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -2903,9 +2903,9 @@
    "fee": "0.3%",
    "chain": "Base",
    "type": "Basic Volatile",
-   "tvl": 120477.87,
+   "tvl": 119986.92,
    "aero_apr": 0.0,
-   "fees_apr": 4.82,
+   "fees_apr": 5.12,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -2914,13 +2914,28 @@
    "gauge": null
   },
   {
+   "pair": "RSGP/USDC",
+   "fee": "1.02%",
+   "chain": "Base",
+   "type": "CL100",
+   "tvl": 119049.98,
+   "aero_apr": 158.25,
+   "fees_apr": 138.56,
+   "price_via": {
+    "token0": "onchain",
+    "token1": "coinbase"
+   },
+   "pool": "0x8E859b6cf564C4ac2b848693C85C496E81DBf6C8",
+   "gauge": "0x77E3E1b150D4509aADE60b73C48f77CAb00272B1"
+  },
+  {
    "pair": "WETH/PENDLE",
    "fee": "0.1%",
    "chain": "Base",
    "type": "CL100",
-   "tvl": 118759.72,
-   "aero_apr": 5.48,
-   "fees_apr": 4.99,
+   "tvl": 118723.05,
+   "aero_apr": 5.5,
+   "fees_apr": 5.04,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -2944,28 +2959,13 @@
    "gauge": "0x197c31c268A87E43ea5D6b60B7f56CeaD6A48892"
   },
   {
-   "pair": "WETH/GOOGLc",
-   "fee": "0.07%",
-   "chain": "Base",
-   "type": "CL50",
-   "tvl": 113468.68,
-   "aero_apr": 68.55,
-   "fees_apr": 64.91,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0x0cABC1f570FC7E80aF454b5bC839b4014B4AcFd1",
-   "gauge": "0xd8C0E093327B5DfB3e654ec520Ff2100C3c20F76"
-  },
-  {
    "pair": "WETH/NVDA",
-   "fee": "0.05%",
+   "fee": "0.02%",
    "chain": "Robinhood",
    "type": "CL50",
-   "tvl": 112079.04,
-   "aero_apr": 664.62,
-   "fees_apr": 529.75,
+   "tvl": 115977.27,
+   "aero_apr": 655.28,
+   "fees_apr": 512.0,
    "price_via": {
     "token0": "coinbase",
     "token1": "spot_consensus"
@@ -2974,28 +2974,43 @@
    "gauge": "0x1471254d950E1390F852Cd1fED8e47be8966CFCF"
   },
   {
-   "pair": "USDC/USDT",
-   "fee": "<0.01%",
-   "chain": "OP Mainnet",
-   "type": "CL1",
-   "tvl": 110602.94,
-   "aero_apr": 29.28,
-   "fees_apr": 4.37,
+   "pair": "WETH/GOOGLc",
+   "fee": "0.03%",
+   "chain": "Base",
+   "type": "CL50",
+   "tvl": 112992.93,
+   "aero_apr": 88.56,
+   "fees_apr": 66.95,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0x0cABC1f570FC7E80aF454b5bC839b4014B4AcFd1",
+   "gauge": "0xd8C0E093327B5DfB3e654ec520Ff2100C3c20F76"
+  },
+  {
+   "pair": "USDC/TAO",
+   "fee": "0.8%",
+   "chain": "Base",
+   "type": "CL100",
+   "tvl": 111937.1,
+   "aero_apr": 62.09,
+   "fees_apr": 71.72,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
    },
-   "pool": "0xBa2b011b3De41274946e6EF93337B451fe47D727",
-   "gauge": "0x9BF2a235F536d2889a5548C7Be8b48d4F5783879"
+   "pool": "0x0b4bdb67D9E755bD8d15328ef809Edf03C28aDB8",
+   "gauge": "0x181268aD602c66162eAd2AE4006e2D11bc4b1573"
   },
   {
    "pair": "USDC/SQD",
    "fee": "0.3%",
    "chain": "Base",
    "type": "CL50",
-   "tvl": 110069.95,
+   "tvl": 111123.05,
    "aero_apr": 0.0,
-   "fees_apr": 17.39,
+   "fees_apr": 17.44,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -3004,13 +3019,28 @@
    "gauge": null
   },
   {
+   "pair": "USDC/USDT",
+   "fee": "<0.01%",
+   "chain": "OP Mainnet",
+   "type": "CL1",
+   "tvl": 110600.27,
+   "aero_apr": 29.88,
+   "fees_apr": 4.51,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0xBa2b011b3De41274946e6EF93337B451fe47D727",
+   "gauge": "0x9BF2a235F536d2889a5548C7Be8b48d4F5783879"
+  },
+  {
    "pair": "EURC/cbBTC",
-   "fee": "0.06%",
+   "fee": "0.04%",
    "chain": "Base",
    "type": "CL100",
-   "tvl": 109688.77,
-   "aero_apr": 31.45,
-   "fees_apr": 34.29,
+   "tvl": 109617.94,
+   "aero_apr": 32.22,
+   "fees_apr": 35.24,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -3023,9 +3053,9 @@
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 109571.06,
+   "tvl": 109577.93,
    "aero_apr": 0.0,
-   "fees_apr": 7.68,
+   "fees_apr": 7.78,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -3034,41 +3064,11 @@
    "gauge": null
   },
   {
-   "pair": "USDC/GBPA",
-   "fee": "0.08%",
-   "chain": "Arc",
-   "type": "CL1",
-   "tvl": 109245.94,
-   "aero_apr": 0.11,
-   "fees_apr": 7.54,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0xF343caBe8bF938a7E413824CAea37bFD7aFA9708",
-   "gauge": "0x599d1bF21D153B0aeE341A8F745a4d457BF91C53"
-  },
-  {
-   "pair": "USDG/GLD",
-   "fee": "0.16%",
-   "chain": "Robinhood",
-   "type": "CL10",
-   "tvl": 107593.35,
-   "aero_apr": 86.28,
-   "fees_apr": 85.53,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "onchain"
-   },
-   "pool": "0x17e5BD3aB5F33FBe2e1dC40d6580Be42C86e38aD",
-   "gauge": "0x943F7d1E1C1159EC960b3426D43d13B6E515c8c3"
-  },
-  {
    "pair": "TRUST/USDC",
    "fee": "2.5%",
    "chain": "Base",
    "type": "CL250",
-   "tvl": 105683.95,
+   "tvl": 107829.11,
    "aero_apr": 0.0,
    "fees_apr": 0.0,
    "price_via": {
@@ -3079,13 +3079,43 @@
    "gauge": null
   },
   {
+   "pair": "USDG/GLD",
+   "fee": "0.05%",
+   "chain": "Robinhood",
+   "type": "CL10",
+   "tvl": 107157.43,
+   "aero_apr": 88.39,
+   "fees_apr": 85.49,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0x17e5BD3aB5F33FBe2e1dC40d6580Be42C86e38aD",
+   "gauge": "0x943F7d1E1C1159EC960b3426D43d13B6E515c8c3"
+  },
+  {
+   "pair": "USDC/GBPA",
+   "fee": "0.04%",
+   "chain": "Arc",
+   "type": "CL1",
+   "tvl": 102577.92,
+   "aero_apr": 0.12,
+   "fees_apr": 8.32,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "onchain"
+   },
+   "pool": "0xF343caBe8bF938a7E413824CAea37bFD7aFA9708",
+   "gauge": "0x599d1bF21D153B0aeE341A8F745a4d457BF91C53"
+  },
+  {
    "pair": "cbBTC/TAROT",
    "fee": "1%",
    "chain": "Base",
    "type": "Basic Volatile",
-   "tvl": 98787.13,
+   "tvl": 99723.82,
    "aero_apr": 0.0,
-   "fees_apr": 0.43,
+   "fees_apr": 0.4,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
@@ -3099,8 +3129,8 @@
    "chain": "Base",
    "type": "CL10",
    "tvl": 97122.0,
-   "aero_apr": 6.4,
-   "fees_apr": 26.48,
+   "aero_apr": 1.31,
+   "fees_apr": 26.26,
    "price_via": {
     "token0": "onchain",
     "token1": "coinbase"
@@ -3109,13 +3139,43 @@
    "gauge": "0xf8088c921901B3E240E83F1Cc8e0F2653b79a286"
   },
   {
+   "pair": "WBTC/USDC",
+   "fee": "0.05%",
+   "chain": "Arbitrum",
+   "type": "CL50",
+   "tvl": 95555.63,
+   "aero_apr": 411.51,
+   "fees_apr": 277.55,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x8e7Dfd89dE71E4A206295CA68760B2fc58ce053c",
+   "gauge": "0x881eA748D2C568900CC8B7Dc94344687Bc3f3078"
+  },
+  {
+   "pair": "USD\u20ae0/USDT",
+   "fee": "<0.01%",
+   "chain": "OP Mainnet",
+   "type": "CL1",
+   "tvl": 94714.38,
+   "aero_apr": 4.98,
+   "fees_apr": 5.36,
+   "price_via": {
+    "token0": "onchain",
+    "token1": "coinbase"
+   },
+   "pool": "0x8714DfABCa929021B215BcfF65104D1c5054B6a8",
+   "gauge": "0x624C290e7Ce15662F0013152C4Cde0a5B59c0096"
+  },
+  {
    "pair": "USDC/USDT",
    "fee": "<0.01%",
    "chain": "Base",
    "type": "CL1",
-   "tvl": 94396.55,
-   "aero_apr": 6.15,
-   "fees_apr": 4.64,
+   "tvl": 94399.14,
+   "aero_apr": 6.27,
+   "fees_apr": 4.69,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -3128,9 +3188,9 @@
    "fee": "<0.01%",
    "chain": "Ink",
    "type": "CL1",
-   "tvl": 93785.3,
-   "aero_apr": 4.39,
-   "fees_apr": 4.74,
+   "tvl": 93910.79,
+   "aero_apr": 4.47,
+   "fees_apr": 4.84,
    "price_via": {
     "token0": "onchain",
     "token1": "coinbase"
@@ -3140,12 +3200,12 @@
   },
   {
    "pair": "WETH/ARB",
-   "fee": "0.03%",
+   "fee": "0.05%",
    "chain": "Arbitrum",
    "type": "CL100",
-   "tvl": 93200.28,
-   "aero_apr": 479.17,
-   "fees_apr": 220.37,
+   "tvl": 93530.43,
+   "aero_apr": 487.14,
+   "fees_apr": 222.88,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
@@ -3169,34 +3229,34 @@
    "gauge": null
   },
   {
-   "pair": "USD\u20ae0/USDT",
-   "fee": "<0.01%",
-   "chain": "OP Mainnet",
-   "type": "CL1",
-   "tvl": 92623.23,
-   "aero_apr": 4.99,
-   "fees_apr": 5.41,
-   "price_via": {
-    "token0": "onchain",
-    "token1": "coinbase"
-   },
-   "pool": "0x8714DfABCa929021B215BcfF65104D1c5054B6a8",
-   "gauge": "0x624C290e7Ce15662F0013152C4Cde0a5B59c0096"
-  },
-  {
-   "pair": "WBTC/USDC",
-   "fee": "0.05%",
-   "chain": "Arbitrum",
-   "type": "CL50",
-   "tvl": 92449.24,
-   "aero_apr": 416.9,
-   "fees_apr": 284.97,
+   "pair": "AERO/wstETH",
+   "fee": "1.05%",
+   "chain": "Base",
+   "type": "CL200",
+   "tvl": 92253.11,
+   "aero_apr": 22.79,
+   "fees_apr": 25.02,
    "price_via": {
     "token0": "coinbase",
     "token1": "coinbase"
    },
-   "pool": "0x8e7Dfd89dE71E4A206295CA68760B2fc58ce053c",
-   "gauge": "0x881eA748D2C568900CC8B7Dc94344687Bc3f3078"
+   "pool": "0x656485a0ce4C7C8275c751f6AAfbF60F658C552c",
+   "gauge": "0x7D5D8E2C3072ea92A5E650dB5F2454822B450a6f"
+  },
+  {
+   "pair": "WETH/USDC",
+   "fee": "0.06%",
+   "chain": "Arbitrum",
+   "type": "CL100",
+   "tvl": 91797.13,
+   "aero_apr": 240.64,
+   "fees_apr": 125.43,
+   "price_via": {
+    "token0": "coinbase",
+    "token1": "coinbase"
+   },
+   "pool": "0x30c83aaECC7ceAbea96b881a62729A1DF366eFd5",
+   "gauge": "0x12430B2f1E1f9D90DE0909aA51E5dD4943A98947"
   },
   {
    "pair": "USDC/MXNB",
@@ -3204,7 +3264,7 @@
    "chain": "Base",
    "type": "CL10",
    "tvl": 91741.58,
-   "aero_apr": 1.36,
+   "aero_apr": 1.39,
    "fees_apr": 13.22,
    "price_via": {
     "token0": "coinbase",
@@ -3218,30 +3278,15 @@
    "fee": "0.05%",
    "chain": "Base",
    "type": "CL10",
-   "tvl": 91005.29,
+   "tvl": 90417.92,
    "aero_apr": 0.0,
-   "fees_apr": 1.04,
+   "fees_apr": 1.15,
    "price_via": {
     "token0": "coinbase",
     "token1": "onchain"
    },
    "pool": "0x986A1CB1236d1F6860996e2a19A68B110E2dFDe4",
    "gauge": null
-  },
-  {
-   "pair": "WETH/USDC",
-   "fee": "0.05%",
-   "chain": "Arbitrum",
-   "type": "CL100",
-   "tvl": 90041.43,
-   "aero_apr": 240.47,
-   "fees_apr": 125.66,
-   "price_via": {
-    "token0": "coinbase",
-    "token1": "coinbase"
-   },
-   "pool": "0x30c83aaECC7ceAbea96b881a62729A1DF366eFd5",
-   "gauge": "0x12430B2f1E1f9D90DE0909aA51E5dD4943A98947"
   }
  ],
  "price_gate": {
