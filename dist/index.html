@@ -499,8 +499,8 @@
           <div class="card">
             <div class="tblwrap">
               <table class="pools" id="dexTable">
-                <thead><tr><th>排名</th><th>DEX</th><th class="num">24H 份额</th><th class="num">24H 成交额</th><th class="num">7 天份额</th></tr></thead>
-                <tbody id="dexShareBody"><tr><td colspan="5">—</td></tr></tbody>
+                <thead><tr><th>排名</th><th>DEX</th><th class="num">24H 份额</th><th class="num">24H 成交额</th><th class="num">TVL</th><th class="num">7 天份额</th></tr></thead>
+                <tbody id="dexShareBody"><tr><td colspan="6">—</td></tr></tbody>
               </table>
             </div>
             <div class="burn-head" style="margin-top:12px"><span class="note" id="dexChartNote">近 90 天每日份额</span><div class="burn-legend" id="dexLegend"></div></div>
@@ -627,7 +627,7 @@
           cs_th_chain: "链", cs_th_count: "达标池数", cs_th_tvl: "TVL 合计", cs_th_fees: "Fees 48H 合计",
           cs_total: "全网合计",
           dex_h2: "DEX 市场份额", dex_note: "按项目合并口径 · 实时",
-          dex_th_rank: "排名", dex_th_name: "DEX", dex_th_share: "24H 份额", dex_th_vol: "24H 成交额", dex_th_share7: "7 天份额",
+          dex_th_rank: "排名", dex_th_name: "DEX", dex_th_share: "24H 份额", dex_th_vol: "24H 成交额", dex_th_tvl: "TVL", dex_th_share7: "7 天份额",
           dex_chart_note: "近 90 天每日份额",
           cs_src_live: "口径：仅统计 TVL ≥ $100,000 的池；48H 手续费合计由各池 Fees APR × TVL ÷ 18250 反推。",
           mech_h2: "新规则收益机制", mech_note: "口径以 2026-10-23 链上解码为准",
@@ -766,7 +766,7 @@
           cs_th_chain: "Chain", cs_th_count: "Qualifying pools", cs_th_tvl: "Total TVL", cs_th_fees: "Total Fees 48H",
           cs_total: "Network total",
           dex_h2: "DEX Market Share", dex_note: "Grouped by project · live",
-          dex_th_rank: "Rank", dex_th_name: "DEX", dex_th_share: "24h Share", dex_th_vol: "24h Volume", dex_th_share7: "7d Share",
+          dex_th_rank: "Rank", dex_th_name: "DEX", dex_th_share: "24h Share", dex_th_vol: "24h Volume", dex_th_tvl: "TVL", dex_th_share7: "7d Share",
           dex_chart_note: "Daily share — last 90 days",
           cs_src_live: "Basis: pools with TVL ≥ $100,000 only; total Fees 48H is derived per pool as Fees APR × TVL ÷ 18250.",
           mech_h2: "New Reward Mechanics", mech_note: "Based on on-chain decoding as of 2026-10-23",
@@ -900,7 +900,7 @@
         ths.forEach(function (th, i) { if (thKeys[i]) th.textContent = t(thKeys[i]); });
         setText("dexH2", t("dex_h2")); setText("dexNote", t("dex_note"));
         var dths = document.querySelectorAll("#dexTable thead th");
-        var dthKeys = ["dex_th_rank", "dex_th_name", "dex_th_share", "dex_th_vol", "dex_th_share7"];
+        var dthKeys = ["dex_th_rank", "dex_th_name", "dex_th_share", "dex_th_vol", "dex_th_tvl", "dex_th_share7"];
         dths.forEach(function (th, i) { if (dthKeys[i]) th.textContent = t(dthKeys[i]); });
         if (typeof window.renderDexShare === "function") window.renderDexShare();
         setText("dexChartNote", t("dex_chart_note"));
@@ -1307,6 +1307,7 @@
       /* ---------- 分页 3：DEX 市场份额（页面打开时实时拉取全网 DEX 成交数据，
          按项目合并口径计算份额；拉取失败时表格保持「—」，不使用任何缓存值） ---------- */
       var dexShareData = null, dexShareBusy = false;
+      var dexTvlMap = null, dexTvlBusy = false;
       /* 口径与 defillama.com/dexs 排名一致（用户 2026-11-26 定）：只计 category=Dexs
          的协议（Kalshi、Polymarket 等预测市场不在内），按 DefiLlama 父协议合并，
          名称用父协议在官网的显示名；无父协议的用其自身名称，未知父协议回退到
@@ -1330,7 +1331,7 @@
       function renderDexShare() {
         var body = $("dexShareBody");
         if (!body) return;
-        if (!dexShareData) { body.innerHTML = '<tr><td colspan="5">—</td></tr>'; return; }
+        if (!dexShareData) { body.innerHTML = '<tr><td colspan="6">—</td></tr>'; return; }
         var rows = dexShareData.slice(0, 5);
         var hasAero = rows.some(function (r) { return r.name === "Aero"; });
         if (!hasAero) {
@@ -1339,7 +1340,8 @@
           if (aero) rows.push(aero);
         }
         body.innerHTML = rows.map(function (r) {
-          return '<tr' + (r.name === "Aero" ? ' class="hl"' : "") + '><td class="mono">' + r.rank + '</td><td>' + escHtml(r.name) + '</td><td class="num mono">' + r.share.toFixed(2) + '%</td><td class="num mono">' + fmtM(r.vol) + '</td><td class="num mono">' + r.share7.toFixed(2) + '%</td></tr>';
+          var tvl = (dexTvlMap && r.key && typeof dexTvlMap[r.key] === "number") ? fmtM(dexTvlMap[r.key]) : "—";
+          return '<tr' + (r.name === "Aero" ? ' class="hl"' : "") + '><td class="mono">' + r.rank + '</td><td>' + escHtml(r.name) + '</td><td class="num mono">' + r.share.toFixed(2) + '%</td><td class="num mono">' + fmtM(r.vol) + '</td><td class="num mono">' + tvl + '</td><td class="num mono">' + r.share7.toFixed(2) + '%</td></tr>';
         }).join("");
       }
       window.renderDexShare = renderDexShare;
@@ -1356,7 +1358,7 @@
           if (has7) tot7 += v7;
           var k = dexGroupKey(p);
           var pp = String(p.parentProtocol || "");
-          var g = groups[k] || (groups[k] = { name: dexGroupName(p), vol: 0, vol7: 0, big: -1, bigName: p.name, slug: pp.indexOf("parent#") === 0 ? pp.slice(7) : (p.slug || null) });
+          var g = groups[k] || (groups[k] = { key: k, name: dexGroupName(p), vol: 0, vol7: 0, big: -1, bigName: p.name, slug: pp.indexOf("parent#") === 0 ? pp.slice(7) : (p.slug || null) });
           if (v > g.big) { g.big = v; g.bigName = p.name; if (pp.indexOf("parent#") !== 0 && p.slug) g.slug = p.slug; }
           g.vol += v; if (has7) g.vol7 += v7;
         });
@@ -1382,6 +1384,31 @@
       }
       window.loadDexShare = loadDexShare;
       loadDexShare();
+      /* TVL 列：与成交额同一分组口径（只计 category=Dexs、按父协议合并），
+         数据来自 DefiLlama 全协议列表的 tvl 字段，页面打开时实时拉取；
+         拉取失败或某组无 TVL 数据时该列保持「—」，不使用任何缓存值。 */
+      function loadDexTvl() {
+        if (dexTvlBusy) return;
+        dexTvlBusy = true;
+        fetch("https://api.llama.fi/lite/protocols2", { cache: "no-store" })
+          .then(function (res) { return res.json(); })
+          .then(function (d) {
+            var map = {};
+            ((d && d.protocols) || []).forEach(function (p) {
+              if (p.category !== "Dexs") return;
+              var tv = p.tvl;
+              if (typeof tv !== "number" || !(tv > 0)) return;
+              var k = dexGroupKey(p);
+              map[k] = (map[k] || 0) + tv;
+            });
+            dexTvlMap = map;
+            renderDexShare();
+          })
+          .catch(function () { /* 拉取失败：TVL 列保持「—」 */ })
+          .finally(function () { dexTvlBusy = false; });
+      }
+      window.loadDexTvl = loadDexTvl;
+      loadDexTvl();
 
       /* ---------- 分页 3：DEX 份额曲线（近 90 天每日份额；画与上方表格
          相同的 5 家——排名前 5，Aero 不在前 5 时追加；分母为全网 DEX
@@ -2641,6 +2668,7 @@
           if (typeof window.loadAutopilot === "function") window.loadAutopilot();
           if (typeof window.loadStatus === "function") window.loadStatus();
           if (typeof window.loadDexShare === "function") window.loadDexShare();
+          if (typeof window.loadDexTvl === "function") window.loadDexTvl();
           if (typeof window.loadDexChart === "function") window.loadDexChart();
         }
         window.__refreshFeeds = refreshFeeds;
