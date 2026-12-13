@@ -1062,11 +1062,11 @@ def coinbase_prices(symbols, stats=None):
         except (urllib.error.URLError, TimeoutError, ConnectionError,
                 OSError) as e:
             return sym, None, True, e.__class__.__name__
+        except UnicodeError as e:
+            # Non-ASCII on-chain symbols cannot form a Coinbase URL.
+            return sym, None, False, e.__class__.__name__
         except (KeyError, TypeError, ValueError) as e:
             # A malformed/non-numeric 200 response may be transient.
-            # Invalid URLs also raise ValueError, but symbols reaching
-            # this point came from the existing production symbol set;
-            # three bounded retries are safer than dropping an anchor.
             return sym, None, True, e.__class__.__name__
         except Exception as e:
             return sym, None, False, e.__class__.__name__
