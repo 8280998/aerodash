@@ -1030,8 +1030,19 @@ def read_incentives(records_by_chain, rpcs_by_chain, now_by_chain):
                 rec["incentives48h_usd"] = 0.0
 
 
-def coinbase_prices(symbols):
-    """symbol -> USD via Coinbase spot (parallel). Missing on failure."""
+def coinbase_prices(symbols, stats=None):
+    """symbol -> USD via Coinbase spot (parallel, transient retries).
+
+    Most on-chain symbols are not listed on Coinbase, so permanent
+    HTTP failures (400/404 and other non-429 4xx responses) are not
+    retried. Timeouts, connection errors, HTTP 429/5xx and malformed
+    200 responses are transient: retry only those symbols for up to
+    three additional rounds, with falling concurrency and backoff.
+    This prevents a brief Coinbase/network failure from silently
+    removing price anchors such as WETH or USDC (2026-12-13: one
+    unretried round lost both and the voting feed fell 201 -> 120).
+    ``stats``, when given, is filled with fetch/retry counters.
+    """
     from concurrent.futures import ThreadPoolExecutor
 
     def one(sym):
@@ -1041,16 +1052,74 @@ def coinbase_prices(symbols):
                 f"https://api.coinbase.com/v2/prices/{asset}-USD/spot",
                 headers={"User-Agent": UA["User-Agent"]})
             with urllib.request.urlopen(req, timeout=8) as r:
-                return sym, float(json.load(r)["data"]["amount"])
-        except Exception:
-            return sym, None
+                px = float(json.load(r)["data"]["amount"])
+            if px <= 0:
+                return sym, None, True, "non-positive price"
+            return sym, px, False, None
+        except urllib.error.HTTPError as e:
+            retryable = e.code == 429 or 500 <= e.code < 600
+            return sym, None, retryable, f"HTTP {e.code}"
+        except (urllib.error.URLError, TimeoutError, ConnectionError,
+                OSError) as e:
+            return sym, None, True, e.__class__.__name__
+        except (KeyError, TypeError, ValueError) as e:
+            # A malformed/non-numeric 200 response may be transient.
+            # Invalid URLs also raise ValueError, but symbols reaching
+            # this point came from the existing production symbol set;
+            # three bounded retries are safer than dropping an anchor.
+            return sym, None, True, e.__class__.__name__
+        except Exception as e:
+            return sym, None, False, e.__class__.__name__
 
     todo = [s for s in sorted(symbols) if s]
     out = {}
-    with ThreadPoolExecutor(max_workers=12) as ex:
-        for sym, px in ex.map(one, todo):
-            if px:
-                out[sym] = px
+    rounds = []
+    pending = todo
+    # Initial round, then three retry rounds for transient failures.
+    schedule = ((12, 0), (4, 2), (2, 5), (1, 10))
+    permanent_failures = 0
+    last_errors = {}
+    for round_no, (workers, delay) in enumerate(schedule):
+        if not pending:
+            break
+        if delay:
+            time.sleep(delay)
+        retry = []
+        recovered = 0
+        with ThreadPoolExecutor(max_workers=workers) as ex:
+            for sym, px, retryable, error in ex.map(one, pending):
+                if px:
+                    out[sym] = px
+                    recovered += 1
+                    last_errors.pop(sym, None)
+                elif retryable:
+                    retry.append(sym)
+                    last_errors[sym] = error
+                else:
+                    permanent_failures += 1
+                    last_errors.pop(sym, None)
+        rounds.append({
+            "round": round_no,
+            "attempted": len(pending),
+            "priced": recovered,
+            "transient_failures": len(retry),
+            "workers": workers,
+        })
+        if round_no or retry:
+            print(f"coinbase fetch round {round_no}: attempted "
+                  f"{len(pending)}, priced {recovered}, transient "
+                  f"failures {len(retry)}", flush=True)
+        pending = retry
+    if stats is not None:
+        stats.update({
+            "requested": len(todo),
+            "priced": len(out),
+            "permanent_failures": permanent_failures,
+            "transient_failures_remaining": len(pending),
+            "transient_failure_symbols": sorted(pending),
+            "transient_errors": {s: last_errors.get(s) for s in pending},
+            "rounds": rounds,
+        })
     return out
 
 
@@ -1570,7 +1639,8 @@ def main():
             if m:
                 symbols.add(m["symbol"])
     symbols.add("AERO")
-    cb = coinbase_prices(symbols)
+    coinbase_fetch = {}
+    cb = coinbase_prices(symbols, stats=coinbase_fetch)
     aero_usd = cb.get("AERO")
     print("coinbase priced symbols:", len(cb), "AERO:", aero_usd, flush=True)
 
@@ -1647,7 +1717,9 @@ def main():
            "coinbase_symbols_priced": len(cb), "chain_stats": stats,
            "pool_count": len(final), "pools": final,
            "token_prices": token_prices, "price_gate": pg_summary,
-           "sugar": sugar_summary}
+           "sugar": sugar_summary,
+           "coinbase_symbol_names": sorted(cb),
+           "coinbase_fetch": coinbase_fetch}
     with open(args.out, "w") as f:
         json.dump(doc, f, indent=1, default=str)
     print(f"wrote {args.out}: {len(final)} pools")

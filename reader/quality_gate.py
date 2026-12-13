@@ -39,7 +39,13 @@ status.json records deployed=false):
   new pools feed, or its stake_apr / allocation drifted > 50% versus
   the previous (valid) pools baseline;
 - raw pool universe shrank > 30% versus the previous run's raw count;
-- pools feed shrank > 50% AND at least one companion health anomaly.
+- pools feed shrank > 50% AND at least one companion health anomaly;
+- Coinbase price anchors WETH or USDC are still missing after the
+  reader's transient retries, or the Coinbase priced-symbol count
+  fell by at least 5 versus the previous status (2026-12-13: three
+  transient Coinbase failures in two days, worst 183 -> 150 symbols
+  with WETH/USDC missing and the voting feed 201 -> 120; both feeds
+  are suspect and restored).
 
 Soft warnings (deploy proceeds with the new data, deployed=true):
 - isolated pools feed shrink > 20% with all other checks green
@@ -102,6 +108,8 @@ ANCHOR = {"pair": "AERO/USDC", "chain": "Base", "type": "Basic Volatile"}
 ANCHOR_DRIFT_MAX = 0.50
 LP_DRIFT_MAX = 0.30
 COINBASE_MIN = 130
+COINBASE_CRITICAL = ("WETH", "USDC")
+COINBASE_DROP_HARD = 5      # priced-symbol fall vs previous status
 SHRINK_MIN_PREV = 50        # feed-shrink comparisons need a real baseline
 SHRINK_WARN_RATIO = 0.80    # feed < 80% of prev -> shrink warning
 SHRINK_HARD_RATIO = 0.50    # feed < 50% of prev + anomaly -> hard failure
@@ -161,7 +169,8 @@ def rel_drift(new, old):
 def raw_health(raw_path):
     """-> (gauge_losses, coinbase_symbols, raw_pools, raw_gauged,
     pg_corrected, pg_unverified_tokens, pg_unverified_pools,
-    sugar_candidates, sugar_matched, sugar_missing, error).
+    sugar_candidates, sugar_matched, sugar_missing,
+    coinbase_symbol_names, error).
     Reads the raw reader output: gauge losses = records carrying a
     'gaugeStates failed' error; coinbase_symbols = top-level
     coinbase_symbols_priced; raw_pools = top-level pool_count
@@ -172,13 +181,13 @@ def raw_health(raw_path):
     summary (absent on pre-v20 raw output -> None)."""
     if not raw_path or not os.path.exists(raw_path):
         return (None, None, None, None, None, None, None, None, None,
-                None, "missing")
+                None, None, "missing")
     try:
         with open(raw_path) as f:
             raw = json.load(f)
     except Exception as e:
         return (None, None, None, None, None, None, None, None, None,
-                None, f"unparsable ({e.__class__.__name__})")
+                None, None, f"unparsable ({e.__class__.__name__})")
     records = raw.get("pools")
     losses = 0
     gauged = 0
@@ -222,22 +231,40 @@ def raw_health(raw_path):
         sg_missing = sg.get("missing")
     else:
         sg_candidates = sg_matched = sg_missing = None
+    names = raw.get("coinbase_symbol_names")
+    if isinstance(names, list):
+        cb_names = {x for x in names if isinstance(x, str) and x}
+    elif records is not None:
+        # Pre-2026-12-13 raw output has no explicit name list; derive
+        # the anchors actually seeded from Coinbase in pool records.
+        cb_names = set()
+        for r in records:
+            via = r.get("price_via") or {}
+            for side in ("0", "1"):
+                if via.get("token" + side) == "coinbase":
+                    sym = r.get("symbol" + side)
+                    if isinstance(sym, str) and sym:
+                        cb_names.add(sym)
+    else:
+        cb_names = None
     return (losses, cs, raw_pools, gauged, pg_corrected, pg_unv_tokens,
-            pg_unv_pools, sg_candidates, sg_matched, sg_missing, None)
+            pg_unv_pools, sg_candidates, sg_matched, sg_missing,
+            cb_names, None)
 
 
-def fetch_prev_raw_pools(url, local_file):
-    """Previous run's raw pool count, best-effort: from a local status
-    file when given (tests / debugging), else by fetching the live
-    status.json the gate itself wrote last run. -> int or None."""
-    doc = None
+def load_prev_status(url, local_file):
+    """Previous run's status, best-effort: the local status fetched at
+    job start when valid, else the live status.json the gate itself
+    wrote last run. -> dict or None."""
     if local_file:
         try:
             with open(local_file) as f:
                 doc = json.load(f)
+            if isinstance(doc, dict) and doc:
+                return doc
         except Exception:
-            return None
-    elif url:
+            pass
+    if url:
         try:
             # requests first: plain urllib reads from aerodash.xyz are
             # truncated mid-body on the hosted runner VM, which used to
@@ -254,8 +281,16 @@ def fetch_prev_raw_pools(url, local_file):
                     url, headers={"User-Agent": "aerodash-quality-gate/2"})
                 with urllib.request.urlopen(req, timeout=20) as resp:
                     doc = json.loads(resp.read().decode("utf-8"))
+            if isinstance(doc, dict) and doc:
+                return doc
         except Exception:
             return None
+    return None
+
+
+def fetch_prev_raw_pools(url, local_file):
+    """Previous run's raw pool count from its status. -> int or None."""
+    doc = load_prev_status(url, local_file)
     if isinstance(doc, dict):
         v = doc.get("raw_pools")
         if isinstance(v, int) and v > 0:
@@ -337,7 +372,7 @@ def main():
     (gauge_losses, coinbase_symbols, raw_pools, raw_gauged,
      pg_corrected, pg_unverified_tokens, pg_unverified_pools,
      sugar_candidates, sugar_matched, sugar_missing,
-     rerr) = raw_health(args.raw)
+     coinbase_symbol_names, rerr) = raw_health(args.raw)
     if rerr:
         warnings.append(f"raw reader output {rerr}; gauge/coinbase/raw "
                         f"checks skipped")
@@ -361,8 +396,39 @@ def main():
         warnings.append(f"coinbase priced symbols low: "
                         f"{coinbase_symbols} (< {COINBASE_MIN})")
 
-    prev_raw_pools = fetch_prev_raw_pools(args.prev_status_url,
-                                          args.prev_status_file)
+    prev_status = load_prev_status(args.prev_status_url,
+                                   args.prev_status_file) or {}
+    prev_raw_pools = prev_status.get("raw_pools")
+    if not isinstance(prev_raw_pools, int) or prev_raw_pools <= 0:
+        prev_raw_pools = None
+    prev_coinbase_symbols = prev_status.get("coinbase_symbols")
+    if (not isinstance(prev_coinbase_symbols, int)
+            or prev_coinbase_symbols <= 0):
+        prev_coinbase_symbols = None
+
+    # Coinbase anchors/coverage: a transient price-source failure can
+    # leave the raw universe intact while silently removing the trust
+    # anchors from hundreds of pools. Both feeds use those prices, so
+    # either failure restores both from their valid baselines.
+    coinbase_failed = False
+    coinbase_critical_missing = []
+    if coinbase_symbol_names is not None:
+        coinbase_critical_missing = [
+            sym for sym in COINBASE_CRITICAL
+            if sym not in coinbase_symbol_names]
+        if coinbase_critical_missing:
+            hard.append("coinbase critical symbols missing after "
+                        "retries: "
+                        + ", ".join(coinbase_critical_missing))
+            coinbase_failed = True
+    if (coinbase_symbols is not None and prev_coinbase_symbols
+            and prev_coinbase_symbols - coinbase_symbols
+            >= COINBASE_DROP_HARD):
+        hard.append(f"coinbase priced symbols fell: "
+                    f"{prev_coinbase_symbols} -> {coinbase_symbols} "
+                    f"({prev_coinbase_symbols - coinbase_symbols} "
+                    f"symbols, >= {COINBASE_DROP_HARD})")
+        coinbase_failed = True
     raw_failed = False
     if (raw_pools is not None and prev_raw_pools
             and raw_pools < (1 - RAW_SHRINK_MAX) * prev_raw_pools):
@@ -418,6 +484,8 @@ def main():
             if coinbase_low:
                 anomalies.append(f"coinbase symbols "
                                  f"{coinbase_symbols} < {COINBASE_MIN}")
+            if coinbase_failed:
+                anomalies.append("coinbase anchor/coverage failure")
             if lp_drift_bad:
                 anomalies.append("lp count drift > 30%")
             if ratio < SHRINK_HARD_RATIO and anomalies:
@@ -425,6 +493,11 @@ def main():
                             f"previous {prev_feed_pools}, with health "
                             f"anomalies: {'; '.join(anomalies)}")
                 pools_failed = True
+            elif anomalies:
+                warnings.append(
+                    f"pools feed shrank: {prev_feed_pools} -> "
+                    f"{feed_pools} ({(1 - ratio):.0%} drop), with "
+                    f"health anomalies: {'; '.join(anomalies)}")
             else:
                 warnings.append(
                     f"pools feed shrank: {prev_feed_pools} -> "
@@ -433,8 +506,9 @@ def main():
                     f"deploying the new feed -- suspected caliber/"
                     f"filter change, not a read failure")
 
-    if raw_failed:
-        # The collapsed read produced both feeds; both are suspect.
+    if raw_failed or coinbase_failed:
+        # The collapsed read / price source produced both feeds;
+        # both are suspect.
         pools_failed = True
         lp_failed = True
 
@@ -481,6 +555,8 @@ def main():
         "sugar_candidates": sugar_candidates,
         "sugar_matched": sugar_matched,
         "sugar_missing": sugar_missing,
+        "prev_coinbase_symbols": prev_coinbase_symbols,
+        "coinbase_critical_missing": coinbase_critical_missing,
     }
     out_dir = os.path.dirname(os.path.abspath(args.status_out))
     os.makedirs(out_dir, exist_ok=True)
