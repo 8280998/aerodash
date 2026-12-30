@@ -1,24 +1,25 @@
 {
- "generated_at": "2026-12-30T17:30:55Z",
+ "generated_at": "2026-12-30T18:25:44Z",
  "deployed": true,
  "hard_failures": [],
  "warnings": [
   "price gate: 25 token price(s) corrected to pool-spot consensus",
-  "price gate: 52 token(s) price-unverified; 129 pool(s) flagged and excluded by the adapter"
+  "price gate: 52 token(s) price-unverified; 129 pool(s) flagged and excluded by the adapter",
+  "burn scan failed this round; cumulative burn total carried forward"
  ],
- "feed_pools": 206,
- "prev_feed_pools": 205,
- "lp_pools": 231,
+ "feed_pools": 208,
+ "prev_feed_pools": 206,
+ "lp_pools": 228,
  "gauge_losses": 0,
  "coinbase_symbols": 184,
  "raw_pools": 2000,
  "raw_gauged": 674,
- "prev_raw_pools": 1998,
+ "prev_raw_pools": 2000,
  "price_tokens_corrected": 25,
  "price_tokens_unverified": 52,
  "price_pools_unverified": 129,
- "sugar_candidates": 208,
- "sugar_matched": 208,
+ "sugar_candidates": 209,
+ "sugar_matched": 209,
  "sugar_missing": 0,
  "prev_coinbase_symbols": 184,
  "coinbase_critical_missing": [],
@@ -30,7 +31,7 @@
  "burn_latest_at": "2026-12-07T20:16:07Z",
  "burn_latest_tx": "0xaf1c10194324839834d1cba80a9698c453b59cf01d73f0462b2fa8e3121bfa3e",
  "burn_latest_block": 67420959,
- "burn_stale": false,
+ "burn_stale": true,
  "burn_history": [
   {
    "block": 53215285,
@@ -61,12 +62,12 @@
    "at": "2026-12-07T20:16:07Z"
   }
  ],
- "ve_nft_count": 33156,
- "ve_locked_wei": "1109296715753120376035404853",
- "ve_locked_aero": 1109296715.7531204,
- "ve_total_supply_aero": 2185644384.354208,
- "ve_block": 77307944,
+ "ve_nft_count": 33158,
+ "ve_locked_wei": "1109339472994863986282943293",
+ "ve_locked_aero": 1109339472.994864,
+ "ve_total_supply_aero": 2185680751.142185,
+ "ve_block": 77324896,
  "ve_stale": false,
- "emis48h_aero": 1628162.62,
+ "emis48h_aero": 1637263.64,
  "emis_span_h": 48.0
 }
